@@ -31,13 +31,13 @@
                 "@id": "csro:HostProcessManipulation_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -79,6 +79,123 @@
                 },
                 {
                     "@id": "csro:BasicScenario_IMG_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_AUTH_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_AUTH_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_AUTH_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_CIC_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_CIC_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_CIC_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_CIC_4"
+                },
+                {
+                    "@id": "csro:BasicScenario_CIC_5"
+                },
+                {
+                    "@id": "csro:BasicScenario_CIC_6"
+                },
+                {
+                    "@id": "csro:BasicScenario_CRM_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_CRM_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_CRM_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_CRM_4"
+                },
+                {
+                    "@id": "csro:BasicScenario_HIS_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_HIS_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_HIS_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_IMG_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_IMG_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_IMG_4"
+                },
+                {
+                    "@id": "csro:BasicScenario_IMG_5"
+                },
+                {
+                    "@id": "csro:BasicScenario_IMG_6"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_4"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_5"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_6"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_7"
+                },
+                {
+                    "@id": "csro:BasicScenario_MON_8"
+                },
+                {
+                    "@id": "csro:BasicScenario_NET_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_NET_4"
+                },
+                {
+                    "@id": "csro:BasicScenario_RTS_4"
+                },
+                {
+                    "@id": "csro:BasicScenario_RTS_5"
+                },
+                {
+                    "@id": "csro:BasicScenario_RTS_6"
+                },
+                {
+                    "@id": "csro:BasicScenario_RTS_7"
+                },
+                {
+                    "@id": "csro:BasicScenario_SCM_1"
+                },
+                {
+                    "@id": "csro:BasicScenario_SCM_2"
+                },
+                {
+                    "@id": "csro:BasicScenario_SCM_3"
+                },
+                {
+                    "@id": "csro:BasicScenario_SCM_4"
                 }
             ],
             "csro:includesComponent": [
@@ -224,7 +341,7 @@
             "rdfs:label": "Host Process Manipulation Risk (BasicScenario)",
             "csro:description": "Risk of container escape and host process manipulation through SysPtrace attack",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -1777,13 +1894,13 @@
                 "@id": "csro:HostProcessManipulation_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -1809,6 +1926,123 @@
                 },
                 {
                     "@id": "csro:HardenedScenario_IMG_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_AUTH_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_AUTH_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_AUTH_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CIC_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CIC_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CIC_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CIC_4"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CIC_5"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CIC_6"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CRM_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CRM_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CRM_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_CRM_4"
+                },
+                {
+                    "@id": "csro:HardenedScenario_HIS_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_HIS_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_HIS_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_IMG_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_IMG_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_IMG_4"
+                },
+                {
+                    "@id": "csro:HardenedScenario_IMG_5"
+                },
+                {
+                    "@id": "csro:HardenedScenario_IMG_6"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_4"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_5"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_6"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_7"
+                },
+                {
+                    "@id": "csro:HardenedScenario_MON_8"
+                },
+                {
+                    "@id": "csro:HardenedScenario_NET_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_NET_4"
+                },
+                {
+                    "@id": "csro:HardenedScenario_RTS_4"
+                },
+                {
+                    "@id": "csro:HardenedScenario_RTS_5"
+                },
+                {
+                    "@id": "csro:HardenedScenario_RTS_6"
+                },
+                {
+                    "@id": "csro:HardenedScenario_RTS_7"
+                },
+                {
+                    "@id": "csro:HardenedScenario_SCM_1"
+                },
+                {
+                    "@id": "csro:HardenedScenario_SCM_2"
+                },
+                {
+                    "@id": "csro:HardenedScenario_SCM_3"
+                },
+                {
+                    "@id": "csro:HardenedScenario_SCM_4"
                 }
             ],
             "csro:includesComponent": [
@@ -1862,7 +2096,7 @@
             "rdfs:label": "Host Process Manipulation Risk (HardenedScenario)",
             "csro:description": "Risk of container escape and host process manipulation through SysPtrace attack",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -2050,13 +2284,13 @@
                 "@id": "csro:HostProcessManipulation_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -2082,6 +2316,123 @@
                 },
                 {
                     "@id": "csro:MixedScenario_IMG_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_AUTH_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_AUTH_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_AUTH_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_CIC_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_CIC_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_CIC_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_CIC_4"
+                },
+                {
+                    "@id": "csro:MixedScenario_CIC_5"
+                },
+                {
+                    "@id": "csro:MixedScenario_CIC_6"
+                },
+                {
+                    "@id": "csro:MixedScenario_CRM_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_CRM_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_CRM_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_CRM_4"
+                },
+                {
+                    "@id": "csro:MixedScenario_HIS_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_HIS_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_HIS_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_IMG_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_IMG_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_IMG_4"
+                },
+                {
+                    "@id": "csro:MixedScenario_IMG_5"
+                },
+                {
+                    "@id": "csro:MixedScenario_IMG_6"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_4"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_5"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_6"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_7"
+                },
+                {
+                    "@id": "csro:MixedScenario_MON_8"
+                },
+                {
+                    "@id": "csro:MixedScenario_NET_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_NET_4"
+                },
+                {
+                    "@id": "csro:MixedScenario_RTS_4"
+                },
+                {
+                    "@id": "csro:MixedScenario_RTS_5"
+                },
+                {
+                    "@id": "csro:MixedScenario_RTS_6"
+                },
+                {
+                    "@id": "csro:MixedScenario_RTS_7"
+                },
+                {
+                    "@id": "csro:MixedScenario_SCM_1"
+                },
+                {
+                    "@id": "csro:MixedScenario_SCM_2"
+                },
+                {
+                    "@id": "csro:MixedScenario_SCM_3"
+                },
+                {
+                    "@id": "csro:MixedScenario_SCM_4"
                 }
             ],
             "csro:includesComponent": [
@@ -2130,7 +2481,7 @@
             "rdfs:label": "Host Process Manipulation Risk (MixedScenario)",
             "csro:description": "Risk of container escape and host process manipulation through SysPtrace attack",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -17906,13 +18257,13 @@
                 "@id": "csro:HostSystemFilesExposed_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -17956,7 +18307,7 @@
             "rdfs:label": "Host System Files Exposed Risk (BasicScenario)",
             "csro:description": "Risk of sensitive host system files being exposed through container with privileged volume mounts",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -18166,13 +18517,13 @@
                 "@id": "csro:HostSystemFilesExposed_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -18193,7 +18544,7 @@
             "rdfs:label": "Host System Files Exposed Risk (HardenedScenario)",
             "csro:description": "Risk of sensitive host system files being exposed through container with privileged volume mounts",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -18322,13 +18673,13 @@
                 "@id": "csro:HostSystemFilesExposed_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -18349,7 +18700,7 @@
             "rdfs:label": "Host System Files Exposed Risk (MixedScenario)",
             "csro:description": "Risk of sensitive host system files being exposed through container with privileged volume mounts",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -21436,13 +21787,13 @@
                 "@id": "csro:CompromisedContainerProcess_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -21486,7 +21837,7 @@
             "rdfs:label": "Compromised Container Process Risk (BasicScenario)",
             "csro:description": "Risk of container process compromise through exploitation of vulnerabilities in public-facing applications",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -21625,13 +21976,13 @@
                 "@id": "csro:CompromisedContainerProcess_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -21652,7 +22003,7 @@
             "rdfs:label": "Compromised Container Process Risk (HardenedScenario)",
             "csro:description": "Risk of container process compromise through exploitation of vulnerabilities in public-facing applications",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -21782,13 +22133,13 @@
                 "@id": "csro:CompromisedContainerProcess_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -21809,7 +22160,7 @@
             "rdfs:label": "Compromised Container Process Risk (MixedScenario)",
             "csro:description": "Risk of container process compromise through exploitation of vulnerabilities in public-facing applications",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -25466,13 +25817,13 @@
                 "@id": "csro:ResourceExhaustionDoS_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -25493,7 +25844,7 @@
             "rdfs:label": "Service Availability Loss Risk (BasicScenario)",
             "csro:description": "Risk of total availability loss through system resource exhaustion",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -26306,13 +26657,13 @@
                 "@id": "csro:ResourceExhaustionDoS_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -26333,7 +26684,7 @@
             "rdfs:label": "Service Availability Loss Risk (HardenedScenario)",
             "csro:description": "Risk of total availability loss through system resource exhaustion",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -27146,13 +27497,13 @@
                 "@id": "csro:ResourceExhaustionDoS_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -27173,7 +27524,7 @@
             "rdfs:label": "Service Availability Loss Risk (MixedScenario)",
             "csro:description": "Risk of total availability loss through system resource exhaustion",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -29180,13 +29531,13 @@
                 "@id": "csro:ComputeResourceTheft_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -29207,7 +29558,7 @@
             "rdfs:label": "Resource Misuse Risk (BasicScenario)",
             "csro:description": "Risk of availability degradation through unauthorized compute resource consumption",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -30020,13 +30371,13 @@
                 "@id": "csro:ComputeResourceTheft_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -30047,7 +30398,7 @@
             "rdfs:label": "Resource Misuse Risk (HardenedScenario)",
             "csro:description": "Risk of availability degradation through unauthorized compute resource consumption",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -30860,13 +31211,13 @@
                 "@id": "csro:ComputeResourceTheft_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -30887,7 +31238,7 @@
             "rdfs:label": "Resource Misuse Risk (MixedScenario)",
             "csro:description": "Risk of availability degradation through unauthorized compute resource consumption",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -32877,13 +33228,13 @@
                 "@id": "csro:FirewallIntegrityViolation_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -32904,7 +33255,7 @@
             "rdfs:label": "Network Security Controls Removal Risk (BasicScenario)",
             "csro:description": "Risk of integrity violation in network security controls exposing system to comprehensive network-based attacks",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -33672,13 +34023,13 @@
                 "@id": "csro:FirewallIntegrityViolation_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -33699,7 +34050,7 @@
             "rdfs:label": "Network Security Controls Removal Risk (HardenedScenario)",
             "csro:description": "Risk of integrity violation in network security controls exposing system to comprehensive network-based attacks",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -34467,13 +34818,13 @@
                 "@id": "csro:FirewallIntegrityViolation_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -34494,7 +34845,7 @@
             "rdfs:label": "Network Security Controls Removal Risk (MixedScenario)",
             "csro:description": "Risk of integrity violation in network security controls exposing system to comprehensive network-based attacks",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -36781,13 +37132,13 @@
                 }
             ],
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -36808,7 +37159,7 @@
             "rdfs:label": "System Integrity Loss Risk (BasicScenario)",
             "csro:description": "Risk of total system integrity and confidentiality compromise through persistent kernel-level access",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -36933,7 +37284,7 @@
             "rdfs:label": "Stealthy Persistence Risk (BasicScenario)",
             "csro:description": "Risk of undetectable persistent compromise with complete system integrity violation",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -38211,13 +38562,13 @@
                 }
             ],
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -38238,7 +38589,7 @@
             "rdfs:label": "System Integrity Loss Risk (HardenedScenario)",
             "csro:description": "Risk of total system integrity and confidentiality compromise through persistent kernel-level access",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -38363,7 +38714,7 @@
             "rdfs:label": "Stealthy Persistence Risk (HardenedScenario)",
             "csro:description": "Risk of undetectable persistent compromise with complete system integrity violation",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -39641,13 +39992,13 @@
                 }
             ],
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -39668,7 +40019,7 @@
             "rdfs:label": "System Integrity Loss Risk (MixedScenario)",
             "csro:description": "Risk of total system integrity and confidentiality compromise through persistent kernel-level access",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -39793,7 +40144,7 @@
             "rdfs:label": "Stealthy Persistence Risk (MixedScenario)",
             "csro:description": "Risk of undetectable persistent compromise with complete system integrity violation",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -42698,13 +43049,13 @@
                 "@id": "csro:Layer2TrafficInterception_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -42725,7 +43076,7 @@
             "rdfs:label": "Network Communication Compromise Risk (BasicScenario)",
             "csro:description": "Risk of confidentiality and integrity breach through man-in-the-middle attacks on network communications",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -43463,13 +43814,13 @@
                 "@id": "csro:Layer2TrafficInterception_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -43490,7 +43841,7 @@
             "rdfs:label": "Network Communication Compromise Risk (HardenedScenario)",
             "csro:description": "Risk of confidentiality and integrity breach through man-in-the-middle attacks on network communications",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -44228,13 +44579,13 @@
                 "@id": "csro:Layer2TrafficInterception_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -44255,7 +44606,7 @@
             "rdfs:label": "Network Communication Compromise Risk (MixedScenario)",
             "csro:description": "Risk of confidentiality and integrity breach through man-in-the-middle attacks on network communications",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -46102,13 +46453,13 @@
                 "@id": "csro:NetworkSegmentationBypass_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -46129,7 +46480,7 @@
             "rdfs:label": "Network Isolation Breach Risk (BasicScenario)",
             "csro:description": "Risk of integrity violation in network segmentation enabling unauthorized access and confidentiality breach",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -46897,13 +47248,13 @@
                 "@id": "csro:NetworkSegmentationBypass_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -46924,7 +47275,7 @@
             "rdfs:label": "Network Isolation Breach Risk (HardenedScenario)",
             "csro:description": "Risk of integrity violation in network segmentation enabling unauthorized access and confidentiality breach",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -47692,13 +48043,13 @@
                 "@id": "csro:NetworkSegmentationBypass_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -47719,7 +48070,7 @@
             "rdfs:label": "Network Isolation Breach Risk (MixedScenario)",
             "csro:description": "Risk of integrity violation in network segmentation enabling unauthorized access and confidentiality breach",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -49591,13 +49942,13 @@
                 "@id": "csro:OTSystemCompromise_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -49618,7 +49969,7 @@
             "rdfs:label": "Industrial System Compromise Risk (BasicScenario)",
             "csro:description": "Risk of integrity and availability loss in industrial control systems causing physical harm or operational disruption",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -50341,13 +50692,13 @@
                 "@id": "csro:OTSystemCompromise_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -50368,7 +50719,7 @@
             "rdfs:label": "Industrial System Compromise Risk (HardenedScenario)",
             "csro:description": "Risk of integrity and availability loss in industrial control systems causing physical harm or operational disruption",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -51091,13 +51442,13 @@
                 "@id": "csro:OTSystemCompromise_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -51118,7 +51469,7 @@
             "rdfs:label": "Industrial System Compromise Risk (MixedScenario)",
             "csro:description": "Risk of integrity and availability loss in industrial control systems causing physical harm or operational disruption",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -52921,13 +53272,13 @@
                 "@id": "csro:PortHijackingDoS_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -52948,7 +53299,7 @@
             "rdfs:label": "Service Disruption Risk (BasicScenario)",
             "csro:description": "Risk of availability loss for network services through port resource denial",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -53671,13 +54022,13 @@
                 "@id": "csro:PortHijackingDoS_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -53698,7 +54049,7 @@
             "rdfs:label": "Service Disruption Risk (HardenedScenario)",
             "csro:description": "Risk of availability loss for network services through port resource denial",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -54421,13 +54772,13 @@
                 "@id": "csro:PortHijackingDoS_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -54448,7 +54799,7 @@
             "rdfs:label": "Service Disruption Risk (MixedScenario)",
             "csro:description": "Risk of availability loss for network services through port resource denial",
             "csro:hasRiskLevel": {
-                "@id": "csro:Significant"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -56256,13 +56607,13 @@
                 "@id": "csro:ServiceImpersonation_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -56283,7 +56634,7 @@
             "rdfs:label": "Authentication Bypass Risk (BasicScenario)",
             "csro:description": "Risk of integrity and confidentiality breach through service impersonation enabling authentication bypass",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -57021,13 +57372,13 @@
                 "@id": "csro:ServiceImpersonation_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -57048,7 +57399,7 @@
             "rdfs:label": "Authentication Bypass Risk (HardenedScenario)",
             "csro:description": "Risk of integrity and confidentiality breach through service impersonation enabling authentication bypass",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -57786,13 +58137,13 @@
                 "@id": "csro:ServiceImpersonation_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -57813,7 +58164,7 @@
             "rdfs:label": "Authentication Bypass Risk (MixedScenario)",
             "csro:description": "Risk of integrity and confidentiality breach through service impersonation enabling authentication bypass",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -59645,13 +59996,13 @@
                 "@id": "csro:TrafficInterception_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -59672,7 +60023,7 @@
             "rdfs:label": "Credential Theft Risk (BasicScenario)",
             "csro:description": "Risk of confidentiality breach through network traffic interception exposing authentication data",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -60410,13 +60761,13 @@
                 "@id": "csro:TrafficInterception_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -60437,7 +60788,7 @@
             "rdfs:label": "Credential Theft Risk (HardenedScenario)",
             "csro:description": "Risk of confidentiality breach through network traffic interception exposing authentication data",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -61175,13 +61526,13 @@
                 "@id": "csro:TrafficInterception_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -61202,7 +61553,7 @@
             "rdfs:label": "Credential Theft Risk (MixedScenario)",
             "csro:description": "Risk of confidentiality breach through network traffic interception exposing authentication data",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Moderate"
             },
             "csro:isTreatedBy": [
                 {
@@ -62983,10 +63334,10 @@
                 "@id": "csro:LowExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:Possible"
+                "@id": "csro:Unlikely"
             }
         },
         {
@@ -63658,10 +64009,10 @@
                 "@id": "csro:LowExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:Possible"
+                "@id": "csro:Unlikely"
             }
         },
         {
@@ -64333,10 +64684,10 @@
                 "@id": "csro:LowExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:Possible"
+                "@id": "csro:Unlikely"
             }
         },
         {
@@ -66163,13 +66514,13 @@
                 "@id": "csro:ContainerEscapeImpact_BasicScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -66190,7 +66541,7 @@
             "rdfs:label": "Host Compromise Risk (BasicScenario)",
             "csro:description": "Risk of total system compromise with complete CIA triad violation through container escape",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -67153,13 +67504,13 @@
                 "@id": "csro:ContainerEscapeImpact_HardenedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -67180,7 +67531,7 @@
             "rdfs:label": "Host Compromise Risk (HardenedScenario)",
             "csro:description": "Risk of total system compromise with complete CIA triad violation through container escape",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -68143,13 +68494,13 @@
                 "@id": "csro:ContainerEscapeImpact_MixedScenario"
             },
             "csro:hasExploitabilityRating": {
-                "@id": "csro:HighExploitability"
+                "@id": "csro:MediumExploitability"
             },
             "csro:hasExposureRating": {
-                "@id": "csro:HighExposure"
+                "@id": "csro:MediumExposure"
             },
             "csro:hasLikelihood": {
-                "@id": "csro:VeryLikely"
+                "@id": "csro:Possible"
             }
         },
         {
@@ -68170,7 +68521,7 @@
             "rdfs:label": "Host Compromise Risk (MixedScenario)",
             "csro:description": "Risk of total system compromise with complete CIA triad violation through container escape",
             "csro:hasRiskLevel": {
-                "@id": "csro:Major"
+                "@id": "csro:Significant"
             },
             "csro:isTreatedBy": [
                 {
@@ -69893,6 +70244,1176 @@
                     "@id": "csro:AlertUnauthorizedAccess"
                 }
             ]
+        },
+        {
+            "@id": "csro:HardenedScenario_HIS_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_8",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_8"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_AUTH_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_NET_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:NET_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CRM_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CRM_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_NET_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:NET_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_HIS_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_SCM_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_RTS_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_HIS_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_IMG_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_SCM_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_RTS_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CIC_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_RTS_7",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_7"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_SCM_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_HIS_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CRM_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_SCM_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_7",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_7"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CRM_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_AUTH_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_NET_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:NET_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_IMG_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_HIS_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_SCM_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CIC_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_AUTH_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_8",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_8"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CRM_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CIC_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CRM_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_NET_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:NET_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CRM_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CIC_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_SCM_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CIC_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CIC_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_SCM_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_RTS_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_IMG_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_SCM_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CIC_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_RTS_7",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_7"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_HIS_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_HIS_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_NET_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:NET_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_7",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_7"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_IMG_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CIC_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_AUTH_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CRM_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_NET_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:NET_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_AUTH_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_IMG_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CIC_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_SCM_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CIC_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_RTS_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CRM_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CIC_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_AUTH_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_IMG_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CIC_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CIC_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_RTS_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_IMG_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_AUTH_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_SCM_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_IMG_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_SCM_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_AUTH_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_IMG_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_IMG_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_IMG_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_HIS_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CRM_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_IMG_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CIC_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_RTS_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_RTS_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_RTS_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_7",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_7"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_8",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_8"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CIC_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_RTS_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_MON_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_CRM_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_IMG_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_HIS_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:HIS_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_SCM_1",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:SCM_1"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_RTS_7",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:RTS_7"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_AUTH_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:AUTH_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_MON_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_IMG_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:MixedScenario_IMG_3",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_CIC_6",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_6"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:HardenedScenario_MON_4",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:MON_4"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CIC_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CRM_2",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CRM_2"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
+        },
+        {
+            "@id": "csro:BasicScenario_CIC_5",
+            "@type": "csro:AssumptionInScenario",
+            "csro:forAssumption": {
+                "@id": "csro:CIC_5"
+            },
+            "csro:hasSatisfactionState": {
+                "@id": "csro:Unknown"
+            }
         }
     ],
     "@context": {
