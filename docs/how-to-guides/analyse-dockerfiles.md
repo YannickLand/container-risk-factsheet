@@ -34,8 +34,7 @@ Verify: `hadolint --version`
 
 Supply Dockerfiles with `--dockerfile`.  The flag is positional — the first `--dockerfile` maps to the first service in `docker-compose.yml`, the second to the second service, and so on.
 
-The repository includes `example/analyzer.dockerfile` (Node 18 Alpine, non-root user,
-pinned `apk` packages) to try this immediately:
+The repository includes `example/analyzer.dockerfile` (Node 18 Alpine, non-root user, pinned `apk` packages) to try this immediately:
 
 ```bash
 # Run against the example Compose file + its Dockerfile

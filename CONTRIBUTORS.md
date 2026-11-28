@@ -8,5 +8,4 @@ Thank you to everyone who has contributed to this project!
 
 ## How to Contribute
 
-Contributions are welcome! Please see the development setup section in the
-[README](README.md) and open a pull request or issue on GitHub.
+Contributions are welcome! Please see the development setup section in the [README](README.md) and open a pull request or issue on GitHub.

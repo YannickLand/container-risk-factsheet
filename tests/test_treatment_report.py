@@ -44,6 +44,13 @@ def _make_action(risk: dict | None = None) -> dict:
 # ---------------------------------------------------------------------------
 
 class TestGetRiskLevel:
+    @pytest.mark.parametrize("level", ["Major", "Significant", "Moderate", "Minor", "Negligible"])
+    def test_csro_risk_levels(self, level):
+        action = {"csro:causesImpact": {"csro:indicates": {
+            "csro:hasRiskLevel": {"@id": f"csro:{level}"}
+        }}}
+        assert _get_risk_level(action) == level
+
     def test_critical(self):
         action = _make_action(_make_risk("Critical"))
         assert _get_risk_level(action) == "Critical"
@@ -113,6 +120,25 @@ class TestGetTreatments:
 # ---------------------------------------------------------------------------
 
 class TestExtractServiceTreatments:
+    def test_csro_levels_are_grouped_and_ordered(self):
+        actions = [
+            _make_action(_make_risk("Minor", [_make_treatment("csro:TMinor")])),
+            _make_action(_make_risk("Significant", [_make_treatment("csro:TSignificant")])),
+            _make_action(_make_risk("Major", [_make_treatment("csro:TMajor")])),
+        ]
+        result = _extract_service_treatments(actions)
+        assert [t["@id"] for t in result["all_treatments"]] == [
+            "csro:TMajor", "csro:TSignificant", "csro:TMinor",
+        ]
+        assert result["summary"]["Unknown"] == 0
+
+    def test_report_does_not_misrepresent_action_specific_weights(self):
+        treatment = _make_treatment("csro:T1")
+        treatment["TreatmentContext"] = {"Exploitability": {"WeightValue": 3}}
+        result = _extract_service_treatments([_make_action(_make_risk("Major", [treatment]))])
+        assert "TreatmentContext" not in result["all_treatments"][0]
+        assert "TreatmentContext" in treatment
+
     def test_counts_grouped_by_level(self):
         t1 = _make_treatment("csro:T1")
         t2 = _make_treatment("csro:T2")

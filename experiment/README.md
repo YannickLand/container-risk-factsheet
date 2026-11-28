@@ -1,23 +1,13 @@
 # Delta Experiment
 
-A reproducible demonstration that the Container Risk Factsheet tool **re-derives factsheets
-deterministically, selectively, and responsively** when a deployment or the knowledge base
-changes. It changes one thing at a time (a *delta*) — a Compose/Dockerfile edit, an
-`assumptions.conf` change, or a knowledge-base edit — and records how the generated factsheet
-moves.
+A reproducible demonstration that the Container Risk Factsheet tool **re-derives factsheets deterministically, selectively, and responsively** when a deployment or the knowledge base changes. It changes one thing at a time (a *delta*) — a Compose/Dockerfile edit, an `assumptions.conf` change, or a knowledge-base edit — and records how the generated factsheet moves.
 
-The single running example is a loosely-configured container (`pid: host` + `cap_add: SYS_PTRACE`,
-a host `/var` volume, an external network) that yields four attack actions. From that baseline,
-the deltas move the assessed risk **both ways**: verifying security controls as *present* hardens
-the posture and lowers risk; verifying them *absent* raises it.
+The single running example is a loosely-configured container (`pid: host` + `cap_add: SYS_PTRACE`, a host `/var` volume, an external network) that yields four attack actions. From that baseline, the deltas move the assessed risk **both ways**: verifying security controls as *present* hardens the posture and lowers risk; verifying them *absent* raises it.
 
 ## Start here
 
-- **[`results/REPORT.md`](results/REPORT.md)** — the key reference: full narrative, baseline
-  definition, every delta, the measurements (determinism, automation ratio, unknown-resolution,
-  latency) and the findings. Self-contained; readable without running anything.
-- **[`DESIGN_NOTES.md`](DESIGN_NOTES.md)** — design rationale and how the design was calibrated
-  to the tool's actual behaviour.
+- **[`results/REPORT.md`](results/REPORT.md)** — the key reference: full narrative, baseline definition, every delta, the measurements (determinism, automation ratio, unknown-resolution, latency) and the findings. Self-contained; readable without running anything.
+- **[`DESIGN_NOTES.md`](DESIGN_NOTES.md)** — design rationale and how the design was calibrated to the tool's actual behaviour.
 - **[`results/`](results/)** — the portable result bundle (CSVs, per-delta diffs, raw runs).
 
 ## The deltas (all single-variable, vs the baseline B0)
@@ -43,8 +33,7 @@ bash experiment/determinism.sh    # determinism check across separate invocation
 python experiment/rollup.py       # regenerate results/ (REPORT.md, CSVs, diffs)
 ```
 
-Each run is a separate `docker run` of the image's `factsheet` CLI, so determinism is tested
-across separate processes and the knowledge-base delta swaps in an edited KB copy via `--data-dir`.
+Each run is a separate `docker run` of the image's `factsheet` CLI, so determinism is tested across separate processes and the knowledge-base delta swaps in an edited KB copy via `--data-dir`.
 
 ## Layout
 

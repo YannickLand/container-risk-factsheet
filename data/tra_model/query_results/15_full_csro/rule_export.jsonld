@@ -138,6 +138,24 @@
                 },
                 {
                     "@id": "csro:ContainerCgroupDoS_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -2726,6 +2744,24 @@
                 },
                 {
                     "@id": "csro:ContainerCgroupResourceHijacking_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -3335,6 +3371,24 @@
                 },
                 {
                     "@id": "csro:ContainerDataFromLocalSystem_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -3944,6 +3998,24 @@
                 },
                 {
                     "@id": "csro:ContainerExploitPublicFacingApp_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -4553,6 +4625,24 @@
                 },
                 {
                     "@id": "csro:ContainerFirewallDisable_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -5162,6 +5252,24 @@
                 },
                 {
                     "@id": "csro:ContainerKernelModuleLoading_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -5771,6 +5879,24 @@
                 },
                 {
                     "@id": "csro:ContainerLayer2MitM_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -6380,6 +6506,24 @@
                 },
                 {
                     "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -6989,6 +7133,24 @@
                 },
                 {
                     "@id": "csro:ContainerOTNetworkAttack_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -7598,6 +7760,24 @@
                 },
                 {
                     "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -8207,6 +8387,24 @@
                 },
                 {
                     "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -8816,6 +9014,24 @@
                 },
                 {
                     "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -9425,6 +9641,24 @@
                 },
                 {
                     "@id": "csro:ContainerPtraceInjection_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -10034,6 +10268,24 @@
                 },
                 {
                     "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -10643,6 +10895,24 @@
                 },
                 {
                     "@id": "csro:ContainerSystemAdminEscape_Exposure_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-6_Weight"
                 }
             ]
         },
@@ -11237,6 +11507,24 @@
                 },
                 {
                     "@id": "csro:ContainerCgroupDoS_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -11831,6 +12119,24 @@
                 },
                 {
                     "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -12425,6 +12731,24 @@
                 },
                 {
                     "@id": "csro:ContainerDataFromLocalSystem_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -13019,6 +13343,24 @@
                 },
                 {
                     "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -13613,6 +13955,24 @@
                 },
                 {
                     "@id": "csro:ContainerFirewallDisable_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -14207,6 +14567,24 @@
                 },
                 {
                     "@id": "csro:ContainerKernelModuleLoading_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -14801,6 +15179,24 @@
                 },
                 {
                     "@id": "csro:ContainerLayer2MitM_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -15395,6 +15791,24 @@
                 },
                 {
                     "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -15989,6 +16403,24 @@
                 },
                 {
                     "@id": "csro:ContainerOTNetworkAttack_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -16583,6 +17015,24 @@
                 },
                 {
                     "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -17177,6 +17627,24 @@
                 },
                 {
                     "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -17771,6 +18239,24 @@
                 },
                 {
                     "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -18365,6 +18851,24 @@
                 },
                 {
                     "@id": "csro:ContainerPtraceInjection_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -18959,6 +19463,24 @@
                 },
                 {
                     "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -19553,6 +20075,24 @@
                 },
                 {
                     "@id": "csro:ContainerSystemAdminEscape_Exploitability_SCM-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-1_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-2_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-3_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-4_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-5_Weight"
+                },
+                {
+                    "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-6_Weight"
                 }
             ]
         },
@@ -20023,6 +20563,2397 @@
                 "@type": "xsd:decimal"
             },
             "csro:effectDescription": "Secrets and config management can limit the capabilities of a highly-privileged container with the SYS_ADMIN capability"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_2_5",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "2.5"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_4_2",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "4.2"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_4_3",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "4.3"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_4_4",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "4.4"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_4_5",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "4.5"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_5_28",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "5.28"
+        },
+        {
+            "@id": "csro:CIS_Docker_Benchmark_6_1",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:CIS_Docker_Benchmark"
+            },
+            "csro:sectionId": "6.1"
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupDoS_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make resource consumption more difficult for an attacker",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerCgroupResourceHijacking_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, trustworthiness of the container, and make it more difficult to hijack computing resources, e.g. for cryptomining",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, but do not make reading confidential files more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, but do not make reading confidential files more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, but do not make reading confidential files more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, but do not make reading confidential files more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, but do not make reading confidential files more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint, but do not make reading confidential files more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Once the container is compromised, container image security practices do not increase the risk of getting caught",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Once the container is compromised, container image security practices do not increase the risk of getting caught",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Once the container is compromised, container image security practices do not increase the risk of getting caught",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Once the container is compromised, container image security practices do not increase the risk of getting caught",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Once the container is compromised, container image security practices do not increase the risk of getting caught",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerDataFromLocalSystem_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Once the container is compromised, container image security practices do not increase the risk of getting caught",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the attack surface of exposed containers",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the attack surface of exposed containers",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the attack surface of exposed containers",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the attack surface of exposed containers",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the attack surface of exposed containers",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerExploitPublicFacingApp_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the attack surface of exposed containers",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerFirewallDisable_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerImageSecurity",
+            "@type": "csro:AssumptionCategory",
+            "csro:description": "Security assumptions related to container image security and integrity."
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make it more difficult for attackers to load malicious modules",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make it more difficult for attackers to load malicious modules",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make it more difficult for attackers to load malicious modules",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make it more difficult for attackers to load malicious modules",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make it more difficult for attackers to load malicious modules",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make it more difficult for attackers to load malicious modules",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of the privileged container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of the privileged container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of the privileged container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of the privileged container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of the privileged container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerKernelModuleLoading_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of the privileged container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerLayer2MitM_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make manipulating network configuration more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerNetworkBridgeEvasion_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of identifying malicious container design",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Medium effect - reduces malicious code in images",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of intercepting layer 2 network traffic",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerOTNetworkAttack_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and the attack surface of a container with access to the layer 2 network",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortNetworkDoS_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortServiceImpersonation_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not make binding privileged ports more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPrivilegedPortTrafficCapture_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices help identifying containers that bind privileged ports and discovering why they do it",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "1.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make the shellcode injection more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make the shellcode injection more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make the shellcode injection more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make the shellcode injection more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make the shellcode injection more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and make the shellcode injection more difficult",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "2.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not restrict the attack surface required for shellcode injection or help to detect attempted attacks",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not restrict the attack surface required for shellcode injection or help to detect attempted attacks",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not restrict the attack surface required for shellcode injection or help to detect attempted attacks",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not restrict the attack surface required for shellcode injection or help to detect attempted attacks",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not restrict the attack surface required for shellcode injection or help to detect attempted attacks",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceInjection_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not restrict the attack surface required for shellcode injection or help to detect attempted attacks",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of discovering host processes",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of discovering host processes",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of discovering host processes",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of discovering host processes",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of discovering host processes",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the difficulty of discovering host processes",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the risk of getting caught or reduce the attack surface of the container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the risk of getting caught or reduce the attack surface of the container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the risk of getting caught or reduce the attack surface of the container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the risk of getting caught or reduce the attack surface of the container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the risk of getting caught or reduce the attack surface of the container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerPtraceProcessDiscovery_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices do not increase the risk of getting caught or reduce the attack surface of the container",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "0.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices greatly reduce the capabilities of a highly privileged container with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices greatly reduce the capabilities of a highly privileged container with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices greatly reduce the capabilities of a highly privileged container with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices greatly reduce the capabilities of a highly privileged container with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices greatly reduce the capabilities of a highly privileged container with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exploitability_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices greatly reduce the capabilities of a highly privileged container with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-1_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities for highly privileged containers with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_1"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-2_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities for highly privileged containers with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_2"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-3_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities for highly privileged containers with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_3"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-4_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities for highly privileged containers with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_4"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-5_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities for highly privileged containers with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_5"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:ContainerSystemAdminEscape_Exposure_IMG-6_Weight",
+            "@type": "csro:AssumptionWeight",
+            "csro:effectDescription": "Container image security practices reduce the software footprint and likelihood of exploitable vulnerabilities for highly privileged containers with the SYS_ADMIN capability",
+            "csro:refersToAssumption": {
+                "@id": "csro:IMG_6"
+            },
+            "csro:weightValue": {
+                "@type": "xsd:decimal",
+                "@value": "3.0"
+            }
+        },
+        {
+            "@id": "csro:IMG_1",
+            "@type": "csro:ContainerSecurityAssumption",
+            "csro:assumptionId": "IMG-1",
+            "csro:belongsToCategory": {
+                "@id": "csro:ContainerImageSecurity"
+            },
+            "csro:description": "App images are scanned for vulnerabilities",
+            "csro:originatesFrom": [
+                {
+                    "@id": "csro:OWASP_Docker_Security_Cheat_Sheet_13"
+                },
+                {
+                    "@id": "csro:OWASP_Docker_Security_Cheat_Sheet_9"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_4_4"
+                },
+                {
+                    "@id": "csro:NIST_SP_800_190_Section_4_1_1"
+                }
+            ]
+        },
+        {
+            "@id": "csro:IMG_2",
+            "@type": "csro:ContainerSecurityAssumption",
+            "csro:assumptionId": "IMG-2",
+            "csro:belongsToCategory": {
+                "@id": "csro:ContainerImageSecurity"
+            },
+            "csro:description": "App uses minimal base images",
+            "csro:originatesFrom": [
+                {
+                    "@id": "csro:OWASP_Docker_Top_10_D04"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_4_3"
+                },
+                {
+                    "@id": "csro:NIST_SP_800_190_Section_4_1_2"
+                }
+            ]
+        },
+        {
+            "@id": "csro:IMG_3",
+            "@type": "csro:ContainerSecurityAssumption",
+            "csro:assumptionId": "IMG-3",
+            "csro:belongsToCategory": {
+                "@id": "csro:ContainerImageSecurity"
+            },
+            "csro:description": "App images are signed and verified",
+            "csro:originatesFrom": [
+                {
+                    "@id": "csro:OWASP_Docker_Security_Cheat_Sheet_13"
+                },
+                {
+                    "@id": "csro:NIST_SP_800_190_Section_4_1_5"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_4_2"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_4_5"
+                },
+                {
+                    "@id": "csro:OWASP_Docker_Top_10_D08"
+                }
+            ]
+        },
+        {
+            "@id": "csro:IMG_4",
+            "@type": "csro:ContainerSecurityAssumption",
+            "csro:assumptionId": "IMG-4",
+            "csro:belongsToCategory": {
+                "@id": "csro:ContainerImageSecurity"
+            },
+            "csro:description": "Dockerfiles of the app pin the base image version",
+            "csro:originatesFrom": [
+                {
+                    "@id": "csro:OWASP_Docker_Security_Cheat_Sheet_9"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_6_1"
+                },
+                {
+                    "@id": "csro:NIST_SP_800_190_Section_4_2_2"
+                }
+            ]
+        },
+        {
+            "@id": "csro:IMG_5",
+            "@type": "csro:ContainerSecurityAssumption",
+            "csro:assumptionId": "IMG-5",
+            "csro:belongsToCategory": {
+                "@id": "csro:ContainerImageSecurity"
+            },
+            "csro:description": "App images are rebuilt and updated regularly",
+            "csro:originatesFrom": [
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_4_4"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_5_28"
+                },
+                {
+                    "@id": "csro:OWASP_Docker_Top_10_D02"
+                },
+                {
+                    "@id": "csro:NIST_SP_800_190_Section_4_1_1"
+                }
+            ]
+        },
+        {
+            "@id": "csro:IMG_6",
+            "@type": "csro:ContainerSecurityAssumption",
+            "csro:assumptionId": "IMG-6",
+            "csro:belongsToCategory": {
+                "@id": "csro:ContainerImageSecurity"
+            },
+            "csro:description": "Device orchestration only uses trusted image registries",
+            "csro:originatesFrom": [
+                {
+                    "@id": "csro:OWASP_Docker_Security_Cheat_Sheet_13"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_2_5"
+                },
+                {
+                    "@id": "csro:CIS_Docker_Benchmark_4_5"
+                },
+                {
+                    "@id": "csro:OWASP_Docker_Top_10_D08"
+                },
+                {
+                    "@id": "csro:NIST_SP_800_190_Section_4_2"
+                }
+            ]
+        },
+        {
+            "@id": "csro:NIST_SP_800_190_Section_4_1_1",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:NIST_SP_800_190"
+            },
+            "csro:sectionId": "§4.1.1"
+        },
+        {
+            "@id": "csro:NIST_SP_800_190_Section_4_2",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:NIST_SP_800_190"
+            },
+            "csro:sectionId": "§4.2"
+        },
+        {
+            "@id": "csro:NIST_SP_800_190_Section_4_2_2",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:NIST_SP_800_190"
+            },
+            "csro:sectionId": "§4.2.2"
+        },
+        {
+            "@id": "csro:OWASP_Docker_Top_10_D08",
+            "@type": "csro:ContainerSecurityStandardSection",
+            "csro:belongsToStandard": {
+                "@id": "csro:OWASP_Docker_Top_10"
+            },
+            "csro:sectionId": "D08"
         }
     ],
     "@context": {

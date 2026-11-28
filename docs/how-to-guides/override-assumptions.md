@@ -57,8 +57,7 @@ factsheet generate-factsheet example/docker-compose.yml \
 
 ## CLI — `.conf` file (recommended for large override sets)
 
-The tool accepts a `.conf` file with `KEY=Value` lines and `#` comments — the
-format used by `example/assumptions.conf`:
+The tool accepts a `.conf` file with `KEY=Value` lines and `#` comments — the format used by `example/assumptions.conf`:
 
 ```ini
 # example/assumptions.conf
@@ -76,9 +75,7 @@ factsheet generate-factsheet example/docker-compose.yml \
   --pretty
 ```
 
-This sets all assumptions in the `IMG`, `RTS`, `NET`, `AUTH`, `MON`, and `CRM`
-categories to `Satisfied`, leaving `SCM`, `HIS`, and `CIC` as their inferred
-state — matching a *hardened* deployment scenario.
+This sets all assumptions in the `IMG`, `RTS`, `NET`, `AUTH`, `MON`, and `CRM` categories to `Satisfied`, leaving `SCM`, `HIS`, and `CIC` as their inferred state — matching a *hardened* deployment scenario.
 
 ## CLI — JSON file
 
@@ -117,8 +114,7 @@ curl -X POST http://localhost:5004/api/v1/generate-factsheet \
   -F "overrides=@example/assumptions.conf"
 ```
 
-The server auto-detects the format: if the content starts with `{` it is parsed as
-JSON, otherwise each `KEY=Value` line is read as a conf entry.
+The server auto-detects the format: if the content starts with `{` it is parsed as JSON, otherwise each `KEY=Value` line is read as a conf entry.
 
 ---
 

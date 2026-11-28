@@ -3,7 +3,7 @@ tags:
 summary: Generate a risk treatment report
 description: |
   Runs the full factsheet pipeline and extracts risk treatment actions grouped
-  by risk level (Critical → High → Moderate → Low → Unknown).
+  by CSRO risk level (Major → Significant → Moderate → Minor → Negligible → Unknown).
 
   The report is useful for prioritising security measures: each entry describes
   a concrete treatment action, the threat it addresses, and the services affected.
@@ -44,7 +44,7 @@ responses:
     description: |
       Per-service treatment report.  Each service entry contains:
       - `summary`: counts per risk level
-      - `treatments_by_level`: treatment actions grouped by Critical/High/Moderate/Low
+      - `treatments_by_level`: treatment actions grouped by risk level
       - `all_treatments`: flat deduplicated list of all treatment actions
     schema:
       type: object

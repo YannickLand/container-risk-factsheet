@@ -131,20 +131,26 @@ factsheet treatment-report factsheet.json --pretty
 {
   "service_name": {
     "summary": {
-      "Critical": 2,
-      "High": 3,
+      "Critical": 0,
+      "Major": 2,
+      "High": 0,
+      "Significant": 3,
       "Moderate": 1,
       "Low": 0,
+      "Minor": 0,
+      "Negligible": 0,
       "Unknown": 0
     },
     "treatments_by_level": {
-      "Critical": [ { "@id": "csro:T_...", ... } ],
-      "High": [...]
+      "Major": [ { "@id": "csro:T_...", ... } ],
+      "Significant": [...]
     },
     "all_treatments": [...]
   }
 }
 ```
+
+The report also retains the legacy Critical, High and Low buckets for older factsheets. Action-specific treatment weights are available in the factsheet, not the deduplicated report.
 
 ---
 

@@ -140,6 +140,10 @@
                     "csro:isImplementedBy": {
                       "extractionMode": "minimal",
                       "fields": ["@id", "@type", "csro:description"]
+                    },
+                    "TreatmentContext": {
+                      "description": "Action-specific addressed assumption state and calculation-rule weights",
+                      "fields": ["AssumptionSatisfactionState", "Exploitability", "Exposure"]
                     }
                   }
                 }

@@ -160,7 +160,7 @@ def generate_treatment_report_endpoint():
     Generate a risk treatment report from an uploaded Docker Compose file.
 
     Runs the full factsheet pipeline and extracts treatment actions grouped
-    by risk level (Critical → High → Moderate → Low).
+    by risk level (Major → Significant → Moderate → Minor → Negligible).
 
     Request (multipart/form-data):
       - compose_file:  The docker-compose.yml file (required)

@@ -25,6 +25,8 @@ from factsheet.dockerfile_analyzer import analyze_dockerfile
 from factsheet.risk_model import (
     RiskModel,
     load_risk_model,
+    load_rule_model,
+    build_assumption_weight_index,
     find_by_id,
     get_ref,
     get_ref_array,
@@ -77,6 +79,7 @@ def generate_factsheet(
 
     # 2. Load risk model once
     model = load_risk_model(data_dir)
+    weight_index = build_assumption_weight_index(load_rule_model(data_dir))
 
     # 3. Extract per-service traits
     per_service_traits = extract_all_traits(normalised)
@@ -117,6 +120,7 @@ def generate_factsheet(
         _prune_satisfied_treatments(
             attack_actions, _satisfied_assumption_ids(assumption_states)
         )
+        _annotate_treatments(attack_actions, assumption_states, weight_index)
 
         result[svc_name] = {
             "ContainerSecurityAssumptionStates": assumption_states,
@@ -143,6 +147,30 @@ def generate_factsheet_from_file(
 # ---------------------------------------------------------------------------
 # Treatment pruning
 # ---------------------------------------------------------------------------
+
+def _annotate_treatments(
+    attack_actions: list[dict],
+    assumption_states: list[dict],
+    weight_index: dict[tuple[str, str], dict],
+) -> None:
+    """Attach the addressed assumption's technique-specific weights."""
+    states = {
+        state["AssumptionID"]: state["CalculatedSatisfactionState"]
+        for state in assumption_states
+    }
+    for action in attack_actions:
+        technique = get_ref(action, "csro:appliesTechnique")
+        impact = action.get("csro:causesImpact", {})
+        risk = impact.get("csro:indicates", {})
+        for treatment in risk.get("csro:isTreatedBy", []):
+            assumption = _treatment_addresses_id(treatment)
+            weights = weight_index.get((technique, assumption), {})
+            treatment["TreatmentContext"] = {
+                "AssumptionSatisfactionState": states.get(assumption),
+                "Exploitability": weights.get("Exploitability"),
+                "Exposure": weights.get("Exposure"),
+            }
+
 
 def _satisfied_assumption_ids(assumption_states: list[dict]) -> set[str]:
     """Return the set of assumption ``@id``s whose state is Satisfied."""

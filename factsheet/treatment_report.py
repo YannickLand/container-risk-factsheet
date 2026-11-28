@@ -10,12 +10,15 @@ A factsheet embeds treatment data inside each attack action::
 
 This module walks that structure, deduplicates treatments by ``@id``, and
 groups them by the risk level of the attack action they address
-(Critical → High → Moderate → Low).
+(Major → Significant → Moderate → Minor → Negligible).
 """
 
 from __future__ import annotations
 
-_LEVEL_ORDER = ["Critical", "High", "Moderate", "Low", "Unknown"]
+_LEVEL_ORDER = [
+    "Critical", "Major", "High", "Significant", "Moderate", "Low", "Minor",
+    "Negligible", "Unknown",
+]
 
 
 def extract_treatments(factsheet: dict) -> dict:
@@ -27,15 +30,18 @@ def extract_treatments(factsheet: dict) -> dict:
 
         {
           "service": {
-            "summary": {"Critical": 2, "High": 1, "Moderate": 0, "Low": 0, "Unknown": 0},
+            "summary": {"Major": 2, "Significant": 1, ...},
             "treatments_by_level": {
-              "Critical": [<treatment>, ...],
-              "High": [...],
+              "Major": [<treatment>, ...],
+              "Significant": [...],
               ...
             },
-            "all_treatments": [<treatment>, ...]   # deduplicated, ordered C→H→M→L
+            "all_treatments": [<treatment>, ...]   # deduplicated within each level
           }
         }
+
+    Action-specific treatment contexts are omitted because deduplication
+    would otherwise retain an arbitrary action's weights.
     """
     report: dict = {}
     for svc_name, svc_data in factsheet.items():
@@ -65,7 +71,8 @@ def _extract_service_treatments(attack_actions: list[dict]) -> dict:
                 continue
             if tid:
                 bucket["seen"].add(tid)
-            bucket["items"].append(t)
+            # A deduplicated report cannot represent an action-specific weight.
+            bucket["items"].append({k: v for k, v in t.items() if k != "TreatmentContext"})
 
     treatments_by_level = {
         level: by_level[level]["items"]

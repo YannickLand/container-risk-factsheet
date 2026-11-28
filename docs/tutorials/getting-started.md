@@ -57,8 +57,7 @@ Run the tool against the example Compose file:
 factsheet generate-factsheet example/docker-compose.yml --pretty
 ```
 
-The output is a JSON object with one key per service.  For the example file you
-will see an `analyzer` service:
+The output is a JSON object with one key per service.  For the example file you will see an `analyzer` service:
 
 ```json
 {
@@ -98,8 +97,7 @@ If you want a quick look at what the tool detects without running the full pipel
 factsheet extract-traits example/docker-compose.yml --pretty
 ```
 
-For the example service you should see traits such as `host_pid`, `cap_add_sys_ptrace`,
-`publicly_exposed`, and `external_network` — reflecting the compose configuration.
+For the example service you should see traits such as `host_pid`, `cap_add_sys_ptrace`, `publicly_exposed`, and `external_network` — reflecting the compose configuration.
 
 ---
 
@@ -115,7 +113,7 @@ factsheet generate-factsheet example/docker-compose.yml -o factsheet.json
 factsheet treatment-report factsheet.json --pretty
 ```
 
-The report groups treatments by risk level: **Critical → High → Moderate → Low**.
+The report groups treatments by CSRO risk level: **Major → Significant → Moderate → Minor → Negligible**. For action-specific assumption weights, consult the generated factsheet.
 
 ---
 

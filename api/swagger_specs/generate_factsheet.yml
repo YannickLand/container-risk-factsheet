@@ -4,6 +4,8 @@ summary: Generate a security risk factsheet
 description: |
   Processes an uploaded Docker Compose file through the full CSRO pipeline:
   trait extraction → assumption evaluation → context matching → attack action assignment.
+  Treatments include the addressed assumption's state and technique-specific
+  exploitability and exposure weights; the weights are not a treatment ranking.
 
   **Overrides format** (`overrides` field — JSON string):
   ```json

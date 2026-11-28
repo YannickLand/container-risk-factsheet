@@ -17,8 +17,7 @@ argument-hint: "[HTTP method and path, e.g. 'POST /api/v1/analyze-config']"
 
 ## Step 1 — Create the swagger spec
 
-Create `api/swagger_specs/<endpoint-name>.yml` **before** writing the endpoint
-(flasgger loads specs at import time):
+Create `api/swagger_specs/<endpoint-name>.yml` **before** writing the endpoint (flasgger loads specs at import time):
 
 ```yaml
 tags:

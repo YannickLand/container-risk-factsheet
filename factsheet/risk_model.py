@@ -8,6 +8,7 @@ in-memory structure and exposes helper methods that mirror the Go reference.
 
 from __future__ import annotations
 import json
+import math
 import os
 from dataclasses import dataclass, field
 from typing import Any
@@ -82,6 +83,61 @@ def load_rule_model(data_dir: str | None = None) -> dict:
     )
     with open(path, "r", encoding="utf-8") as fh:
         return json.load(fh)
+
+
+def build_assumption_weight_index(rule_model: dict) -> dict[tuple[str, str], dict]:
+    """Index assumption weights by attack technique and assumption."""
+    graph = rule_model.get("@graph")
+    if not isinstance(graph, list):
+        raise RuntimeError("Rule export must contain an @graph array")
+    nodes = {node["@id"]: node for node in graph if isinstance(node, dict) and "@id" in node}
+    rule_types = {
+        "csro:ExploitabilityCalculationRule": "Exploitability",
+        "csro:ExposureCalculationRule": "Exposure",
+    }
+    index: dict[tuple[str, str], dict] = {}
+    for rule in graph:
+        if not isinstance(rule, dict):
+            raise RuntimeError("Rule export contains a non-object graph node")
+        node_types = rule.get("@type", [])
+        if isinstance(node_types, str):
+            node_types = [node_types]
+        for rule_type, dimension in rule_types.items():
+            if rule_type not in node_types:
+                continue
+            rule_id = rule.get("@id", "")
+            technique = get_ref(rule, "csro:appliesTo")
+            weight_ids = get_ref_array(rule, "csro:hasWeight")
+            if not rule_id or not technique or not weight_ids:
+                raise RuntimeError(f"Incomplete {dimension} calculation rule: {rule_id}")
+            for weight_id in weight_ids:
+                weight = nodes.get(weight_id)
+                if weight is None:
+                    raise RuntimeError(f"Missing assumption weight {weight_id} in rule {rule_id}")
+                assumption = get_ref(weight, "csro:refersToAssumption")
+                value = weight.get("csro:weightValue")
+                if isinstance(value, dict):
+                    value = value.get("@value")
+                try:
+                    number = float(value)
+                except (TypeError, ValueError) as exc:
+                    raise RuntimeError(f"Invalid weight value in {weight_id}: {value!r}") from exc
+                if not assumption or not math.isfinite(number) or number < 0:
+                    raise RuntimeError(f"Invalid assumption or weight value in {weight_id}")
+                dimensions = index.setdefault((technique, assumption), {})
+                if dimension in dimensions:
+                    raise RuntimeError(
+                        f"Duplicate {dimension} weight for {technique} and {assumption}"
+                    )
+                dimensions[dimension] = {
+                    "RuleID": rule_id,
+                    "AssumptionWeightID": weight_id,
+                    "WeightValue": number,
+                    "EffectDescription": weight.get("csro:effectDescription"),
+                }
+    if not index:
+        raise RuntimeError("Rule export contains no assumption weights")
+    return index
 
 
 # ---------------------------------------------------------------------------

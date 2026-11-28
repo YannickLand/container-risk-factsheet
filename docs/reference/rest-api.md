@@ -114,19 +114,25 @@ Run the full factsheet pipeline and return a prioritised risk treatment report g
 {
   "service_name": {
     "summary": {
-      "Critical": 2,
-      "High": 1,
+      "Critical": 0,
+      "Major": 2,
+      "High": 0,
+      "Significant": 1,
       "Moderate": 3,
       "Low": 0,
+      "Minor": 0,
+      "Negligible": 0,
       "Unknown": 0
     },
     "treatments_by_level": {
-      "Critical": [ { "@id": "csro:T_...", "rdfs:label": "..." } ]
+      "Major": [ { "@id": "csro:T_...", "rdfs:label": "..." } ]
     },
     "all_treatments": [...]
   }
 }
 ```
+
+The report also retains the legacy Critical, High and Low buckets for older factsheets. Action-specific treatment weights are available in the generated factsheet rather than this deduplicated report.
 
 **Example — inline JSON overrides:**
 ```bash
