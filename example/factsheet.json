@@ -5,7 +5,7 @@
         "AssumptionID": "csro:NET_1",
         "AssumptionDescription": "App container networks are segmented",
         "AssumptionCategory": "Security assumptions related to network security and segmentation.",
-        "CalculatedSatisfactionState": "Dissatisfied",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": [
           "external_network(absence)"
         ],
@@ -83,7 +83,7 @@
         "AssumptionID": "csro:NET_2",
         "AssumptionDescription": "Host-level firewall rules and network policies are applied",
         "AssumptionCategory": "Security assumptions related to network security and segmentation.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": [
           "host-level_firewall"
         ],
@@ -150,7 +150,7 @@
         "AssumptionID": "csro:RTS_1",
         "AssumptionDescription": "App containers are run as non-root user",
         "AssumptionCategory": "Security assumptions related to container runtime configuration and behavior.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": [
           "non-root_user"
         ],
@@ -261,7 +261,7 @@
         "AssumptionID": "csro:RTS_2",
         "AssumptionDescription": "App containers use read-only file systems",
         "AssumptionCategory": "Security assumptions related to container runtime configuration and behavior.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": [
           "read_only_filesystem"
         ],
@@ -408,7 +408,7 @@
         "AssumptionID": "csro:IMG_1",
         "AssumptionDescription": "App images are scanned for vulnerabilities",
         "AssumptionCategory": "Security assumptions related to container image security and integrity.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": [
           "dockerfile_no_findings"
         ],
@@ -475,7 +475,7 @@
         "AssumptionID": "csro:AUTH_1",
         "AssumptionDescription": "Authentication for exposed container APIs is enforced",
         "AssumptionCategory": "Security assumptions related to authentication and access control.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:AUTH_1",
@@ -529,7 +529,7 @@
         "AssumptionID": "csro:AUTH_2",
         "AssumptionDescription": "Role-based access control is used for orchestration and container management",
         "AssumptionCategory": "Security assumptions related to authentication and access control.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:AUTH_2",
@@ -572,7 +572,7 @@
         "AssumptionID": "csro:AUTH_3",
         "AssumptionDescription": "Access to container management interfaces (e.g., Docker socket) is restricted",
         "AssumptionCategory": "Security assumptions related to authentication and access control.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:AUTH_3",
@@ -906,7 +906,7 @@
         "AssumptionID": "csro:CRM_1",
         "AssumptionDescription": "Regular risk assessments of apps and host devices are performed",
         "AssumptionCategory": "Security assumptions related to compliance and risk management.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:CRM_1",
@@ -938,7 +938,7 @@
         "AssumptionID": "csro:CRM_2",
         "AssumptionDescription": "The operation's asset inventory is maintained",
         "AssumptionCategory": "Security assumptions related to compliance and risk management.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:CRM_2",
@@ -970,7 +970,7 @@
         "AssumptionID": "csro:CRM_3",
         "AssumptionDescription": "Container security policies along the app lifecycle are documented and enforced",
         "AssumptionCategory": "Security assumptions related to compliance and risk management.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:CRM_3",
@@ -1090,7 +1090,7 @@
         "AssumptionID": "csro:CRM_4",
         "AssumptionDescription": "Periodic audits and reviews of apps and host devices are conducted",
         "AssumptionCategory": "Security assumptions related to compliance and risk management.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:CRM_4",
@@ -1295,7 +1295,7 @@
         "AssumptionID": "csro:IMG_2",
         "AssumptionDescription": "App uses minimal base images",
         "AssumptionCategory": "Security assumptions related to container image security and integrity.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:IMG_2",
@@ -1349,7 +1349,7 @@
         "AssumptionID": "csro:IMG_3",
         "AssumptionDescription": "App images are signed and verified",
         "AssumptionCategory": "Security assumptions related to container image security and integrity.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:IMG_3",
@@ -1425,7 +1425,7 @@
         "AssumptionID": "csro:IMG_4",
         "AssumptionDescription": "Dockerfiles of the app pin the base image version",
         "AssumptionCategory": "Security assumptions related to container image security and integrity.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:IMG_4",
@@ -1479,7 +1479,7 @@
         "AssumptionID": "csro:IMG_5",
         "AssumptionDescription": "App images are rebuilt and updated regularly",
         "AssumptionCategory": "Security assumptions related to container image security and integrity.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:IMG_5",
@@ -1544,7 +1544,7 @@
         "AssumptionID": "csro:IMG_6",
         "AssumptionDescription": "Device orchestration only uses trusted image registries",
         "AssumptionCategory": "Security assumptions related to container image security and integrity.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:IMG_6",
@@ -1620,7 +1620,7 @@
         "AssumptionID": "csro:MON_1",
         "AssumptionDescription": "Container-level logging is enabled",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_1",
@@ -1696,7 +1696,7 @@
         "AssumptionID": "csro:MON_2",
         "AssumptionDescription": "Processes on the host device are monitored for anomalous behavior",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_2",
@@ -1728,7 +1728,7 @@
         "AssumptionID": "csro:MON_3",
         "AssumptionDescription": "Runtime security tools (e.g. Falco, Trivy) are used",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_3",
@@ -1804,7 +1804,7 @@
         "AssumptionID": "csro:MON_4",
         "AssumptionDescription": "Incident response procedures are implemented",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_4",
@@ -1858,7 +1858,7 @@
         "AssumptionID": "csro:MON_5",
         "AssumptionDescription": "Logs are centralized and protected",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_5",
@@ -1912,7 +1912,7 @@
         "AssumptionID": "csro:MON_6",
         "AssumptionDescription": "Decoy containers (honeypots) are deployed on the device to detect malicious activity",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_6",
@@ -1944,7 +1944,7 @@
         "AssumptionID": "csro:MON_7",
         "AssumptionDescription": "Container API calls and orchestration events are monitored for anomalies",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_7",
@@ -1976,7 +1976,7 @@
         "AssumptionID": "csro:MON_8",
         "AssumptionDescription": "Alerts are triggered for unauthorized access attempts to container registries or APIs",
         "AssumptionCategory": "Security assumptions related to monitoring, detection and response.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:MON_8",
@@ -2008,7 +2008,7 @@
         "AssumptionID": "csro:NET_3",
         "AssumptionDescription": "Inter-container communication is encrypted",
         "AssumptionCategory": "Security assumptions related to network security and segmentation.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:NET_3",
@@ -2051,7 +2051,7 @@
         "AssumptionID": "csro:NET_4",
         "AssumptionDescription": "Ingress/egress controls for containers are implemented",
         "AssumptionCategory": "Security assumptions related to network security and segmentation.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:NET_4",
@@ -2127,7 +2127,7 @@
         "AssumptionID": "csro:RTS_4",
         "AssumptionDescription": "Seccomp is implemented on the device",
         "AssumptionCategory": "Security assumptions related to container runtime configuration and behavior.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:RTS_4",
@@ -2203,7 +2203,7 @@
         "AssumptionID": "csro:RTS_5",
         "AssumptionDescription": "AppArmor is implemented on the device",
         "AssumptionCategory": "Security assumptions related to container runtime configuration and behavior.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:RTS_5",
@@ -2268,7 +2268,7 @@
         "AssumptionID": "csro:RTS_6",
         "AssumptionDescription": "SELinux is implemented on the device",
         "AssumptionCategory": "Security assumptions related to container runtime configuration and behavior.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:RTS_6",
@@ -2333,7 +2333,7 @@
         "AssumptionID": "csro:RTS_7",
         "AssumptionDescription": "App containers have minimal access to host resources",
         "AssumptionCategory": "Security assumptions related to container runtime configuration and behavior.",
-        "CalculatedSatisfactionState": "Unknown",
+        "CalculatedSatisfactionState": "Satisfied",
         "RequiredTraits": null,
         "AssumptionDetails": {
           "@id": "csro:RTS_7",
@@ -2842,14 +2842,38 @@
           }
         },
         "type": ""
+      },
+      {
+        "id": "dockerfile_analyzed",
+        "name": "dockerfile_analyzed",
+        "source": "dockerfile",
+        "sourceDetails": {
+          "service": "analyzer",
+          "tool": "hadolint",
+          "total_findings": 0,
+          "error_count": 0,
+          "warning_count": 0,
+          "info_count": 0
+        },
+        "type": "dockerfile_analysis"
+      },
+      {
+        "id": "dockerfile_no_findings",
+        "name": "dockerfile_no_findings",
+        "source": "dockerfile",
+        "sourceDetails": {
+          "service": "analyzer",
+          "tool": "hadolint"
+        },
+        "type": "dockerfile_analysis"
       }
     ],
     "MatchingContextScenario": {
-      "ScenarioDescription": "Hybrid cloud deployment with varying security controls across on-premises and cloud environments",
-      "ScenarioLabel": "Hybrid Cloud Scenario",
+      "ScenarioDescription": "Balanced approach with moderate security controls across all categories, typical for mid-sized organizations",
+      "ScenarioLabel": "Balanced Container Security Scenario",
       "csro:includesAssumption": [
         {
-          "@id": "csro:HybridCloudScenario_AUTH_1",
+          "@id": "csro:BalancedContainerSecurityScenario_AUTH_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:AUTH_1",
@@ -2862,7 +2886,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_AUTH_2",
+          "@id": "csro:BalancedContainerSecurityScenario_AUTH_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:AUTH_2",
@@ -2875,7 +2899,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_AUTH_3",
+          "@id": "csro:BalancedContainerSecurityScenario_AUTH_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:AUTH_3",
@@ -2883,12 +2907,12 @@
             "csro:assumptionId": "AUTH-3"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CIC_1",
+          "@id": "csro:BalancedContainerSecurityScenario_CIC_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CIC_1",
@@ -2896,12 +2920,12 @@
             "csro:assumptionId": "CIC-1"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Satisfied",
+            "@id": "csro:Unknown",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CIC_2",
+          "@id": "csro:BalancedContainerSecurityScenario_CIC_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CIC_2",
@@ -2914,7 +2938,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CIC_3",
+          "@id": "csro:BalancedContainerSecurityScenario_CIC_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CIC_3",
@@ -2927,7 +2951,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CIC_4",
+          "@id": "csro:BalancedContainerSecurityScenario_CIC_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CIC_4",
@@ -2940,7 +2964,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CIC_5",
+          "@id": "csro:BalancedContainerSecurityScenario_CIC_5",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CIC_5",
@@ -2953,7 +2977,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CIC_6",
+          "@id": "csro:BalancedContainerSecurityScenario_CIC_6",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CIC_6",
@@ -2966,7 +2990,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CRM_1",
+          "@id": "csro:BalancedContainerSecurityScenario_CRM_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CRM_1",
@@ -2974,12 +2998,12 @@
             "csro:assumptionId": "CRM-1"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CRM_2",
+          "@id": "csro:BalancedContainerSecurityScenario_CRM_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CRM_2",
@@ -2987,12 +3011,12 @@
             "csro:assumptionId": "CRM-2"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CRM_3",
+          "@id": "csro:BalancedContainerSecurityScenario_CRM_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CRM_3",
@@ -3000,12 +3024,12 @@
             "csro:assumptionId": "CRM-3"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_CRM_4",
+          "@id": "csro:BalancedContainerSecurityScenario_CRM_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:CRM_4",
@@ -3013,12 +3037,12 @@
             "csro:assumptionId": "CRM-4"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_HIS_1",
+          "@id": "csro:BalancedContainerSecurityScenario_HIS_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:HIS_1",
@@ -3031,7 +3055,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_HIS_2",
+          "@id": "csro:BalancedContainerSecurityScenario_HIS_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:HIS_2",
@@ -3044,7 +3068,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_HIS_3",
+          "@id": "csro:BalancedContainerSecurityScenario_HIS_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:HIS_3",
@@ -3057,7 +3081,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_IMG_1",
+          "@id": "csro:BalancedContainerSecurityScenario_IMG_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:IMG_1",
@@ -3070,7 +3094,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_IMG_2",
+          "@id": "csro:BalancedContainerSecurityScenario_IMG_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:IMG_2",
@@ -3078,12 +3102,12 @@
             "csro:assumptionId": "IMG-2"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_IMG_3",
+          "@id": "csro:BalancedContainerSecurityScenario_IMG_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:IMG_3",
@@ -3091,12 +3115,12 @@
             "csro:assumptionId": "IMG-3"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_IMG_4",
+          "@id": "csro:BalancedContainerSecurityScenario_IMG_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:IMG_4",
@@ -3104,12 +3128,12 @@
             "csro:assumptionId": "IMG-4"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_IMG_5",
+          "@id": "csro:BalancedContainerSecurityScenario_IMG_5",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:IMG_5",
@@ -3117,12 +3141,12 @@
             "csro:assumptionId": "IMG-5"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_IMG_6",
+          "@id": "csro:BalancedContainerSecurityScenario_IMG_6",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:IMG_6",
@@ -3130,12 +3154,12 @@
             "csro:assumptionId": "IMG-6"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_1",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_1",
@@ -3148,7 +3172,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_2",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_2",
@@ -3156,12 +3180,12 @@
             "csro:assumptionId": "MON-2"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_3",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_3",
@@ -3169,12 +3193,12 @@
             "csro:assumptionId": "MON-3"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_4",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_4",
@@ -3182,12 +3206,12 @@
             "csro:assumptionId": "MON-4"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_5",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_5",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_5",
@@ -3195,12 +3219,12 @@
             "csro:assumptionId": "MON-5"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_6",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_6",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_6",
@@ -3208,12 +3232,12 @@
             "csro:assumptionId": "MON-6"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_7",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_7",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_7",
@@ -3221,12 +3245,12 @@
             "csro:assumptionId": "MON-7"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_MON_8",
+          "@id": "csro:BalancedContainerSecurityScenario_MON_8",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:MON_8",
@@ -3234,12 +3258,12 @@
             "csro:assumptionId": "MON-8"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_NET_1",
+          "@id": "csro:BalancedContainerSecurityScenario_NET_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:NET_1",
@@ -3252,7 +3276,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_NET_2",
+          "@id": "csro:BalancedContainerSecurityScenario_NET_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:NET_2",
@@ -3265,7 +3289,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_NET_3",
+          "@id": "csro:BalancedContainerSecurityScenario_NET_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:NET_3",
@@ -3273,12 +3297,12 @@
             "csro:assumptionId": "NET-3"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_NET_4",
+          "@id": "csro:BalancedContainerSecurityScenario_NET_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:NET_4",
@@ -3286,12 +3310,12 @@
             "csro:assumptionId": "NET-4"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_1",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_1",
@@ -3304,7 +3328,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_2",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_2",
@@ -3312,12 +3336,12 @@
             "csro:assumptionId": "RTS-2"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_3",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_3",
@@ -3325,12 +3349,12 @@
             "csro:assumptionId": "RTS-3"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_4",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_4",
@@ -3338,12 +3362,12 @@
             "csro:assumptionId": "RTS-4"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_5",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_5",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_5",
@@ -3351,12 +3375,12 @@
             "csro:assumptionId": "RTS-5"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_6",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_6",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_6",
@@ -3364,12 +3388,12 @@
             "csro:assumptionId": "RTS-6"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_RTS_7",
+          "@id": "csro:BalancedContainerSecurityScenario_RTS_7",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:RTS_7",
@@ -3377,12 +3401,12 @@
             "csro:assumptionId": "RTS-7"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Unknown",
+            "@id": "csro:Satisfied",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_SCM_1",
+          "@id": "csro:BalancedContainerSecurityScenario_SCM_1",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:SCM_1",
@@ -3390,12 +3414,12 @@
             "csro:assumptionId": "SCM-1"
           },
           "csro:hasSatisfactionState": {
-            "@id": "csro:Satisfied",
+            "@id": "csro:Unknown",
             "@type": "csro:SatisfactionState"
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_SCM_2",
+          "@id": "csro:BalancedContainerSecurityScenario_SCM_2",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:SCM_2",
@@ -3408,7 +3432,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_SCM_3",
+          "@id": "csro:BalancedContainerSecurityScenario_SCM_3",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:SCM_3",
@@ -3421,7 +3445,7 @@
           }
         },
         {
-          "@id": "csro:HybridCloudScenario_SCM_4",
+          "@id": "csro:BalancedContainerSecurityScenario_SCM_4",
           "@type": "csro:AssumptionInScenario",
           "csro:forAssumption": {
             "@id": "csro:SCM_4",
@@ -3469,9 +3493,9 @@
     },
     "PossibleAttackActions": [
       {
-        "@id": "csro:ContainerPtraceInjectionAttack_HybridCloudScenario",
+        "@id": "csro:ContainerPtraceInjectionAttack_BalancedContainerSecurityScenario",
         "@type": "csro:AttackAction",
-        "csro:description": "ContainerPtraceInjection attack applied in HybridCloudScenario context",
+        "csro:description": "ContainerPtraceInjection attack applied in BalancedContainerSecurityScenario context",
         "csro:appliesTechnique": {
           "@id": "csro:ContainerPtraceInjection",
           "@type": "csro:ContainerAttackTechnique",
@@ -3497,7 +3521,7 @@
           }
         },
         "csro:causesImpact": {
-          "@id": "csro:HostProcessManipulation_HybridCloudScenario",
+          "@id": "csro:HostProcessManipulation_BalancedContainerSecurityScenario",
           "@type": "csro:Impact",
           "csro:description": "Integrity and confidentiality of host processes compromised through code injection, enabling unauthorized control and data access at host level",
           "csro:hasImpactRating": {
@@ -3506,13 +3530,16 @@
             "csro:description": "Disastrous impact rating indicating catastrophic consequences."
           },
           "csro:indicates": {
-            "@id": "csro:HostProcessManipulationRisk_HybridCloudScenario",
+            "@id": "csro:HostProcessManipulationRisk_BalancedContainerSecurityScenario",
             "@type": "csro:Risk",
             "csro:description": "Risk of container escape and host process manipulation through SysPtrace attack",
             "csro:hasRiskLevel": {
-              "@id": "csro:Significant",
-              "@type": "csro:RiskLevel",
-              "rdfs:label": "Significant"
+              "@id": "csro:Moderate",
+              "@type": [
+                "csro:RiskLevel",
+                "csro:ImpactRating"
+              ],
+              "rdfs:label": "Moderate"
             },
             "csro:isTreatedBy": [
               {
@@ -3524,6 +3551,21 @@
                   "@id": "csro:CIC_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-1"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_CIC-1_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help ensuring the trustworthiness of container images and identifying malicious scripts for shellcode injection"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_CIC-1_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help identifying malicious scripts (e.g., introduced through dependencies) for shellcode injection"
+                  }
                 }
               },
               {
@@ -3535,6 +3577,21 @@
                   "@id": "csro:CIC_2",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-2"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_CIC-2_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help ensuring the trustworthiness of container images and identifying malicious scripts for shellcode injection"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_CIC-2_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help identifying malicious scripts (e.g., introduced through dependencies) for shellcode injection"
+                  }
                 }
               },
               {
@@ -3546,6 +3603,21 @@
                   "@id": "csro:CIC_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-3"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_CIC-3_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help ensuring the trustworthiness of container images and identifying malicious scripts for shellcode injection"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_CIC-3_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help identifying malicious scripts (e.g., introduced through dependencies) for shellcode injection"
+                  }
                 }
               },
               {
@@ -3557,6 +3629,21 @@
                   "@id": "csro:CIC_4",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-4"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_CIC-4_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help ensuring the trustworthiness of container images and identifying malicious scripts for shellcode injection"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_CIC-4_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help identifying malicious scripts (e.g., introduced through dependencies) for shellcode injection"
+                  }
                 }
               },
               {
@@ -3568,6 +3655,21 @@
                   "@id": "csro:CIC_5",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-5"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_CIC-5_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help ensuring the trustworthiness of container images and identifying malicious scripts for shellcode injection"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_CIC-5_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help identifying malicious scripts (e.g., introduced through dependencies) for shellcode injection"
+                  }
                 }
               },
               {
@@ -3579,227 +3681,21 @@
                   "@id": "csro:CIC_6",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-6"
-                }
-              },
-              {
-                "@id": "csro:PerformRegularRiskAssessments",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Perform regular risk assessments of applications and host infrastructure",
-                "rdfs:label": "Perform Regular Risk Assessments",
-                "csro:addresses": {
-                  "@id": "csro:CRM_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-1"
-                }
-              },
-              {
-                "@id": "csro:MaintainAssetInventory",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Maintain comprehensive asset inventory for container infrastructure",
-                "rdfs:label": "Maintain Asset Inventory",
-                "csro:addresses": {
-                  "@id": "csro:CRM_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-2"
-                }
-              },
-              {
-                "@id": "csro:DocumentSecurityPolicies",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Document and enforce container security policies throughout application lifecycle",
-                "rdfs:label": "Document Security Policies",
-                "csro:addresses": {
-                  "@id": "csro:CRM_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-3"
-                }
-              },
-              {
-                "@id": "csro:ConductPeriodicAudits",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Conduct periodic security audits and reviews of containers and host devices",
-                "rdfs:label": "Conduct Periodic Audits",
-                "csro:addresses": {
-                  "@id": "csro:CRM_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-4"
-                }
-              },
-              {
-                "@id": "csro:ScanContainerImages",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Perform vulnerability scanning on container images to identify and address security issues",
-                "rdfs:label": "Scan Container Images",
-                "csro:addresses": {
-                  "@id": "csro:IMG_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-1"
                 },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:dockerfile_no_findings",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container image vulnerability analysis found zero security findings",
-                    "rdfs:label": ""
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_CIC-6_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help ensuring the trustworthiness of container images and identifying malicious scripts for shellcode injection"
                   },
-                  {
-                    "@id": "csro:dockerfile_analyzed",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container image has been analyzed for vulnerabilities with vulnerability scanner",
-                    "rdfs:label": ""
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_CIC-6_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls help identifying malicious scripts (e.g., introduced through dependencies) for shellcode injection"
                   }
-                ]
-              },
-              {
-                "@id": "csro:UseMinimalBaseImages",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Use minimal base images to reduce attack surface and container footprint",
-                "rdfs:label": "Use Minimal Base Images",
-                "csro:addresses": {
-                  "@id": "csro:IMG_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-2"
-                }
-              },
-              {
-                "@id": "csro:SignAndVerifyImages",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Sign and verify container images to ensure authenticity and integrity",
-                "rdfs:label": "Sign And Verify Images",
-                "csro:addresses": {
-                  "@id": "csro:IMG_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-3"
-                }
-              },
-              {
-                "@id": "csro:PinBaseImageVersions",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Pin base image versions in Dockerfiles to ensure reproducibility and control updates",
-                "rdfs:label": "Pin Base Image Versions",
-                "csro:addresses": {
-                  "@id": "csro:IMG_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-4"
-                }
-              },
-              {
-                "@id": "csro:RebuildImagesRegularly",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Rebuild and update container images regularly to address vulnerabilities and apply patches",
-                "rdfs:label": "Rebuild Images Regularly",
-                "csro:addresses": {
-                  "@id": "csro:IMG_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-5"
-                }
-              },
-              {
-                "@id": "csro:UseTrustedRegistries",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Use only trusted and verified image registries for container deployment",
-                "rdfs:label": "Use Trusted Registries",
-                "csro:addresses": {
-                  "@id": "csro:IMG_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-6"
-                }
-              },
-              {
-                "@id": "csro:RunAsNonRootUser",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure containers to run with non-root user privileges to limit potential damage",
-                "rdfs:label": "Run As Non Root User",
-                "csro:addresses": {
-                  "@id": "csro:RTS_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-1"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineUserConfiguration",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for configuring container user permissions",
-                  "rdfs:label": "Container User Configuration Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:non-root_user",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container runs with non-root user privileges",
-                    "rdfs:label": ""
-                  }
-                ]
-              },
-              {
-                "@id": "csro:EnableReadOnlyFilesystem",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Mount container filesystem as read-only to prevent malicious file modifications",
-                "rdfs:label": "Enable Read Only Filesystem",
-                "csro:addresses": {
-                  "@id": "csro:RTS_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-2"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineFilesystem",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container filesystem security",
-                  "rdfs:label": "Container Filesystem Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:read_only_filesystem",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container filesystem is mounted as read-only",
-                    "rdfs:label": ""
-                  }
-                ]
-              },
-              {
-                "@id": "csro:MinimizeCapabilities",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy containers with minimal Linux capabilities to reduce attack surface",
-                "rdfs:label": "Minimize Capabilities",
-                "csro:addresses": {
-                  "@id": "csro:RTS_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-3"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineCapabilities",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for managing Linux capabilities in containers",
-                  "rdfs:label": "Container Capabilities Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:cap_drop_all",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Docker deployment trait to drop all Linux capabilities.",
-                    "rdfs:label": ""
-                  }
-                ]
-              },
-              {
-                "@id": "csro:ImplementSeccomp",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement Seccomp profiles to restrict system calls available to containers",
-                "rdfs:label": "Implement Seccomp",
-                "csro:addresses": {
-                  "@id": "csro:RTS_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-4"
-                }
-              },
-              {
-                "@id": "csro:EnforceAPIAuthentication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enforce authentication mechanisms for all exposed container APIs",
-                "rdfs:label": "Enforce API Authentication",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-1"
                 }
               },
               {
@@ -3811,158 +3707,21 @@
                   "@id": "csro:HIS_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "HIS-3"
-                }
-              },
-              {
-                "@id": "csro:EnableContainerLogging",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enable comprehensive container-level logging for security monitoring and audit",
-                "rdfs:label": "Enable Container Logging",
-                "csro:addresses": {
-                  "@id": "csro:MON_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-1"
-                }
-              },
-              {
-                "@id": "csro:MonitorProcessBehavior",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor host processes for anomalous behavior and suspicious activities",
-                "rdfs:label": "Monitor Process Behavior",
-                "csro:addresses": {
-                  "@id": "csro:MON_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-2"
-                }
-              },
-              {
-                "@id": "csro:UseRuntimeSecurityTools",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy runtime security tools to detect and respond to container threats",
-                "rdfs:label": "Use Runtime Security Tools",
-                "csro:addresses": {
-                  "@id": "csro:MON_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIncidentResponse",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement and maintain incident response procedures for container security events",
-                "rdfs:label": "Implement Incident Response",
-                "csro:addresses": {
-                  "@id": "csro:MON_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-4"
-                }
-              },
-              {
-                "@id": "csro:CentralizeAndProtectLogs",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Centralize logs and implement protection mechanisms to ensure integrity",
-                "rdfs:label": "Centralize And Protect Logs",
-                "csro:addresses": {
-                  "@id": "csro:MON_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-5"
-                }
-              },
-              {
-                "@id": "csro:DeployDecoyContainers",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy decoy containers as honeypots to detect malicious activities",
-                "rdfs:label": "Deploy Decoy Containers",
-                "csro:addresses": {
-                  "@id": "csro:MON_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-6"
-                }
-              },
-              {
-                "@id": "csro:MonitorAPIAndOrchestration",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor container API calls and orchestration events for anomalous patterns",
-                "rdfs:label": "Monitor API And Orchestration",
-                "csro:addresses": {
-                  "@id": "csro:MON_7",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-7"
-                }
-              },
-              {
-                "@id": "csro:AlertUnauthorizedAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure alerts for unauthorized access attempts to registries and APIs",
-                "rdfs:label": "Alert Unauthorized Access",
-                "csro:addresses": {
-                  "@id": "csro:MON_8",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-8"
-                }
-              },
-              {
-                "@id": "csro:SegmentNetworks",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement network segmentation to limit container communication and reduce attack spread",
-                "rdfs:label": "Segment Networks",
-                "csro:addresses": {
-                  "@id": "csro:NET_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-1"
                 },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                }
-              },
-              {
-                "@id": "csro:ConfigureHostFirewall",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure host-level firewall rules and network policies to control traffic",
-                "rdfs:label": "Configure Host Firewall",
-                "csro:addresses": {
-                  "@id": "csro:NET_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-2"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:host-level_firewall",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Host-level firewall rules and network policies are configured and active",
-                    "rdfs:label": ""
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceInjectionExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exploitability_HIS-3_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Host infrastructure security does not increase the difficulty of shellcode injection"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceInjectionExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceInjection_Exposure_HIS-3_Weight",
+                    "WeightValue": 3.0,
+                    "EffectDescription": "Monitoring of processes on the host device greatly increases the chances of detecting a shellcode injection attack"
                   }
-                ]
-              },
-              {
-                "@id": "csro:EncryptInterContainerCommunication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Encrypt inter-container communication to protect data in transit",
-                "rdfs:label": "Encrypt Inter Container Communication",
-                "csro:addresses": {
-                  "@id": "csro:NET_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIngressEgressControls",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement ingress and egress controls to restrict container network traffic",
-                "rdfs:label": "Implement Ingress Egress Controls",
-                "csro:addresses": {
-                  "@id": "csro:NET_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-4"
                 }
               }
             ]
@@ -4001,158 +3760,158 @@
           }
         ],
         "csro:hasExploitabilityRating": {
-          "csro:description": "Medium exploitability rating",
-          "@id": "csro:MediumExploitability",
+          "csro:description": "Low exploitability rating",
+          "@id": "csro:LowExploitability",
           "@type": "csro:ExploitabilityRating"
         },
         "csro:hasExposureRating": {
-          "csro:description": "Medium exposure rating",
-          "@id": "csro:MediumExposure",
+          "csro:description": "Low exposure rating",
+          "@id": "csro:LowExposure",
           "@type": "csro:ExposureRating"
         },
         "csro:hasLikelihood": {
-          "rdfs:label": "Possible",
-          "@id": "csro:Possible",
+          "rdfs:label": "Very Unlikely",
+          "@id": "csro:VeryUnlikely",
           "@type": "csro:Likelihood"
         },
         "csro:inContext": {
-          "rdfs:label": "Hybrid Cloud Scenario",
-          "csro:description": "Hybrid cloud deployment with varying security controls across on-premises and cloud environments",
+          "rdfs:label": "Balanced Container Security Scenario",
+          "csro:description": "Balanced approach with moderate security controls across all categories, typical for mid-sized organizations",
           "csro:includesAssumption": [
             {
-              "@id": "csro:HybridCloudScenario_AUTH_1"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_2"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_3"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_5"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_6"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_1"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_2"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_3"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_4"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_5"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_6"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_1"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_2"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_3"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_4"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_5"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_6"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_7"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_8"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_8"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_1"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_2"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_3"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_4"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_4"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_5"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_6"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_7"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_4"
             }
           ],
           "csro:includesComponent": [
@@ -4172,14 +3931,14 @@
               "@id": "csro:OtherApplications"
             }
           ],
-          "@id": "csro:HybridCloudScenario",
+          "@id": "csro:BalancedContainerSecurityScenario",
           "@type": "csro:ContextScenario"
         }
       },
       {
-        "@id": "csro:ContainerDataFromLocalSystemAttack_HybridCloudScenario",
+        "@id": "csro:ContainerDataFromLocalSystemAttack_BalancedContainerSecurityScenario",
         "@type": "csro:AttackAction",
-        "csro:description": "ContainerDataFromLocalSystem attack applied in HybridCloudScenario context",
+        "csro:description": "ContainerDataFromLocalSystem attack applied in BalancedContainerSecurityScenario context",
         "csro:appliesTechnique": {
           "@id": "csro:ContainerDataFromLocalSystem",
           "@type": "csro:ContainerAttackTechnique",
@@ -4200,7 +3959,7 @@
           }
         },
         "csro:causesImpact": {
-          "@id": "csro:HostSystemFilesExposed_HybridCloudScenario",
+          "@id": "csro:HostSystemFilesExposed_BalancedContainerSecurityScenario",
           "@type": "csro:Impact",
           "csro:description": "Confidential host system files exposed through privileged container volume mounts, potentially revealing sensitive configuration, credentials, or data.",
           "csro:hasImpactRating": {
@@ -4212,29 +3971,15 @@
             "csro:description": "Moderate impact rating indicating significant but manageable consequences."
           },
           "csro:indicates": {
-            "@id": "csro:HostSystemFilesExposedRisk_HybridCloudScenario",
+            "@id": "csro:HostSystemFilesExposedRisk_BalancedContainerSecurityScenario",
             "@type": "csro:Risk",
             "csro:description": "Risk of sensitive host system files being exposed through container with privileged volume mounts",
             "csro:hasRiskLevel": {
-              "@id": "csro:Moderate",
-              "@type": [
-                "csro:RiskLevel",
-                "csro:ImpactRating"
-              ],
-              "rdfs:label": "Moderate"
+              "@id": "csro:Minor",
+              "@type": "csro:RiskLevel",
+              "rdfs:label": "Minor"
             },
             "csro:isTreatedBy": [
-              {
-                "@id": "csro:RestrictManagementAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Restrict access to container management interfaces to authorized users and processes",
-                "rdfs:label": "Restrict Management Access",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-3"
-                }
-              },
               {
                 "@id": "csro:SecureCICDPipeline",
                 "@type": "csro:RiskTreatment",
@@ -4244,6 +3989,21 @@
                   "@id": "csro:CIC_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-1"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_CIC-1_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Securing the build pipeline can remove the need for confidential files (e.g., secrets) in the production environment"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_CIC-1_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Securing the build pipeline can remove the need for confidential files (e.g., secrets) in the production environment"
+                  }
                 }
               },
               {
@@ -4255,100 +4015,21 @@
                   "@id": "csro:CIC_6",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-6"
-                }
-              },
-              {
-                "@id": "csro:RunAsNonRootUser",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure containers to run with non-root user privileges to limit potential damage",
-                "rdfs:label": "Run As Non Root User",
-                "csro:addresses": {
-                  "@id": "csro:RTS_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-1"
                 },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineUserConfiguration",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for configuring container user permissions",
-                  "rdfs:label": "Container User Configuration Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:non-root_user",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container runs with non-root user privileges",
-                    "rdfs:label": ""
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_CIC-6_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Separating development and production (e.g., different environment configuration files) counter attacks that target to expose these secrets"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_CIC-6_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Separating development and production reduces the amount of files that can be exposed to an attacker"
                   }
-                ]
-              },
-              {
-                "@id": "csro:MinimizeCapabilities",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy containers with minimal Linux capabilities to reduce attack surface",
-                "rdfs:label": "Minimize Capabilities",
-                "csro:addresses": {
-                  "@id": "csro:RTS_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-3"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineCapabilities",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for managing Linux capabilities in containers",
-                  "rdfs:label": "Container Capabilities Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:cap_drop_all",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Docker deployment trait to drop all Linux capabilities.",
-                    "rdfs:label": ""
-                  }
-                ]
-              },
-              {
-                "@id": "csro:ImplementSeccomp",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement Seccomp profiles to restrict system calls available to containers",
-                "rdfs:label": "Implement Seccomp",
-                "csro:addresses": {
-                  "@id": "csro:RTS_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-4"
-                }
-              },
-              {
-                "@id": "csro:ImplementAppArmor",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement AppArmor profiles to enforce mandatory access control for containers",
-                "rdfs:label": "Implement App Armor",
-                "csro:addresses": {
-                  "@id": "csro:RTS_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-5"
-                }
-              },
-              {
-                "@id": "csro:ImplementSELinux",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement SELinux policies to provide mandatory access control for containers",
-                "rdfs:label": "Implement SELinux",
-                "csro:addresses": {
-                  "@id": "csro:RTS_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-6"
-                }
-              },
-              {
-                "@id": "csro:MinimizeHostResourceAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Minimize container access to host resources through proper isolation and restrictions",
-                "rdfs:label": "Minimize Host Resource Access",
-                "csro:addresses": {
-                  "@id": "csro:RTS_7",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "RTS-7"
                 }
               },
               {
@@ -4360,6 +4041,21 @@
                   "@id": "csro:SCM_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-1"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_SCM-1_Weight",
+                    "WeightValue": 3.0,
+                    "EffectDescription": "Secrets management controls restrict access to confidential data, especially when access to privileged directories is granted"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_SCM-1_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "Secrets management controls protect sensitive credentials from exposure"
+                  }
                 }
               },
               {
@@ -4371,6 +4067,21 @@
                   "@id": "csro:SCM_2",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-2"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_SCM-2_Weight",
+                    "WeightValue": 3.0,
+                    "EffectDescription": "Secrets management controls restrict access to confidential data, especially when access to privileged directories is granted"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_SCM-2_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "Secrets management controls protect sensitive credentials from exposure"
+                  }
                 }
               },
               {
@@ -4382,6 +4093,21 @@
                   "@id": "csro:SCM_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-3"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_SCM-3_Weight",
+                    "WeightValue": 3.0,
+                    "EffectDescription": "Secrets management controls restrict access to confidential data, especially when access to privileged directories is granted"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_SCM-3_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "Secrets management controls protect sensitive credentials from exposure"
+                  }
                 }
               },
               {
@@ -4393,72 +4119,21 @@
                   "@id": "csro:SCM_4",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-4"
-                }
-              },
-              {
-                "@id": "csro:EnforceAPIAuthentication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enforce authentication mechanisms for all exposed container APIs",
-                "rdfs:label": "Enforce API Authentication",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-1"
-                }
-              },
-              {
-                "@id": "csro:ImplementRBAC",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement role-based access control for container orchestration and management",
-                "rdfs:label": "Implement RBAC",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-2"
-                }
-              },
-              {
-                "@id": "csro:PerformRegularRiskAssessments",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Perform regular risk assessments of applications and host infrastructure",
-                "rdfs:label": "Perform Regular Risk Assessments",
-                "csro:addresses": {
-                  "@id": "csro:CRM_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-1"
-                }
-              },
-              {
-                "@id": "csro:MaintainAssetInventory",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Maintain comprehensive asset inventory for container infrastructure",
-                "rdfs:label": "Maintain Asset Inventory",
-                "csro:addresses": {
-                  "@id": "csro:CRM_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-2"
-                }
-              },
-              {
-                "@id": "csro:DocumentSecurityPolicies",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Document and enforce container security policies throughout application lifecycle",
-                "rdfs:label": "Document Security Policies",
-                "csro:addresses": {
-                  "@id": "csro:CRM_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-3"
-                }
-              },
-              {
-                "@id": "csro:ConductPeriodicAudits",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Conduct periodic security audits and reviews of containers and host devices",
-                "rdfs:label": "Conduct Periodic Audits",
-                "csro:addresses": {
-                  "@id": "csro:CRM_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-4"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_SCM-4_Weight",
+                    "WeightValue": 3.0,
+                    "EffectDescription": "Secrets management controls restrict access to confidential data, especially when access to privileged directories is granted"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_SCM-4_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "Secrets management controls protect sensitive credentials from exposure"
+                  }
                 }
               },
               {
@@ -4470,158 +4145,21 @@
                   "@id": "csro:HIS_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "HIS-3"
-                }
-              },
-              {
-                "@id": "csro:EnableContainerLogging",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enable comprehensive container-level logging for security monitoring and audit",
-                "rdfs:label": "Enable Container Logging",
-                "csro:addresses": {
-                  "@id": "csro:MON_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-1"
-                }
-              },
-              {
-                "@id": "csro:MonitorProcessBehavior",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor host processes for anomalous behavior and suspicious activities",
-                "rdfs:label": "Monitor Process Behavior",
-                "csro:addresses": {
-                  "@id": "csro:MON_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-2"
-                }
-              },
-              {
-                "@id": "csro:UseRuntimeSecurityTools",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy runtime security tools to detect and respond to container threats",
-                "rdfs:label": "Use Runtime Security Tools",
-                "csro:addresses": {
-                  "@id": "csro:MON_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIncidentResponse",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement and maintain incident response procedures for container security events",
-                "rdfs:label": "Implement Incident Response",
-                "csro:addresses": {
-                  "@id": "csro:MON_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-4"
-                }
-              },
-              {
-                "@id": "csro:CentralizeAndProtectLogs",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Centralize logs and implement protection mechanisms to ensure integrity",
-                "rdfs:label": "Centralize And Protect Logs",
-                "csro:addresses": {
-                  "@id": "csro:MON_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-5"
-                }
-              },
-              {
-                "@id": "csro:DeployDecoyContainers",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy decoy containers as honeypots to detect malicious activities",
-                "rdfs:label": "Deploy Decoy Containers",
-                "csro:addresses": {
-                  "@id": "csro:MON_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-6"
-                }
-              },
-              {
-                "@id": "csro:MonitorAPIAndOrchestration",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor container API calls and orchestration events for anomalous patterns",
-                "rdfs:label": "Monitor API And Orchestration",
-                "csro:addresses": {
-                  "@id": "csro:MON_7",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-7"
-                }
-              },
-              {
-                "@id": "csro:AlertUnauthorizedAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure alerts for unauthorized access attempts to registries and APIs",
-                "rdfs:label": "Alert Unauthorized Access",
-                "csro:addresses": {
-                  "@id": "csro:MON_8",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-8"
-                }
-              },
-              {
-                "@id": "csro:SegmentNetworks",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement network segmentation to limit container communication and reduce attack spread",
-                "rdfs:label": "Segment Networks",
-                "csro:addresses": {
-                  "@id": "csro:NET_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-1"
                 },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                }
-              },
-              {
-                "@id": "csro:ConfigureHostFirewall",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure host-level firewall rules and network policies to control traffic",
-                "rdfs:label": "Configure Host Firewall",
-                "csro:addresses": {
-                  "@id": "csro:NET_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-2"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:host-level_firewall",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Host-level firewall rules and network policies are configured and active",
-                    "rdfs:label": ""
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exploitability_HIS-3_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Host infrastructure security does not directly increase the effort to read confidential files"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerDataFromLocalSystemExposureRule",
+                    "AssumptionWeightID": "csro:ContainerDataFromLocalSystem_Exposure_HIS-3_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "Monitoring confidential files on the host system can expose unauthorized read access"
                   }
-                ]
-              },
-              {
-                "@id": "csro:EncryptInterContainerCommunication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Encrypt inter-container communication to protect data in transit",
-                "rdfs:label": "Encrypt Inter Container Communication",
-                "csro:addresses": {
-                  "@id": "csro:NET_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIngressEgressControls",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement ingress and egress controls to restrict container network traffic",
-                "rdfs:label": "Implement Ingress Egress Controls",
-                "csro:addresses": {
-                  "@id": "csro:NET_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-4"
                 }
               }
             ]
@@ -4654,158 +4192,158 @@
           }
         ],
         "csro:hasExploitabilityRating": {
-          "csro:description": "Medium exploitability rating",
-          "@id": "csro:MediumExploitability",
+          "csro:description": "Low exploitability rating",
+          "@id": "csro:LowExploitability",
           "@type": "csro:ExploitabilityRating"
         },
         "csro:hasExposureRating": {
-          "csro:description": "Medium exposure rating",
-          "@id": "csro:MediumExposure",
+          "csro:description": "Low exposure rating",
+          "@id": "csro:LowExposure",
           "@type": "csro:ExposureRating"
         },
         "csro:hasLikelihood": {
-          "rdfs:label": "Possible",
-          "@id": "csro:Possible",
+          "rdfs:label": "Very Unlikely",
+          "@id": "csro:VeryUnlikely",
           "@type": "csro:Likelihood"
         },
         "csro:inContext": {
-          "rdfs:label": "Hybrid Cloud Scenario",
-          "csro:description": "Hybrid cloud deployment with varying security controls across on-premises and cloud environments",
+          "rdfs:label": "Balanced Container Security Scenario",
+          "csro:description": "Balanced approach with moderate security controls across all categories, typical for mid-sized organizations",
           "csro:includesAssumption": [
             {
-              "@id": "csro:HybridCloudScenario_AUTH_1"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_2"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_3"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_5"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_6"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_1"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_2"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_3"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_4"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_5"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_6"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_1"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_2"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_3"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_4"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_5"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_6"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_7"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_8"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_8"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_1"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_2"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_3"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_4"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_4"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_5"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_6"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_7"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_4"
             }
           ],
           "csro:includesComponent": [
@@ -4825,14 +4363,14 @@
               "@id": "csro:OtherApplications"
             }
           ],
-          "@id": "csro:HybridCloudScenario",
+          "@id": "csro:BalancedContainerSecurityScenario",
           "@type": "csro:ContextScenario"
         }
       },
       {
-        "@id": "csro:ContainerExploitPublicFacingAppAttack_HybridCloudScenario",
+        "@id": "csro:ContainerExploitPublicFacingAppAttack_BalancedContainerSecurityScenario",
         "@type": "csro:AttackAction",
-        "csro:description": "ContainerExploitPublicFacingApp attack applied in HybridCloudScenario context",
+        "csro:description": "ContainerExploitPublicFacingApp attack applied in BalancedContainerSecurityScenario context",
         "csro:appliesTechnique": {
           "@id": "csro:ContainerExploitPublicFacingApp",
           "@type": "csro:ContainerAttackTechnique",
@@ -4853,7 +4391,7 @@
           }
         },
         "csro:causesImpact": {
-          "@id": "csro:CompromisedContainerProcess_HybridCloudScenario",
+          "@id": "csro:CompromisedContainerProcess_BalancedContainerSecurityScenario",
           "@type": "csro:Impact",
           "csro:description": "Integrity and confidentiality of application process compromised through exploitation of public-facing vulnerabilities, enabling unauthorized control of the compromised application",
           "csro:hasImpactRating": {
@@ -4862,51 +4400,15 @@
             "csro:description": "Critical impact rating indicating severe consequences."
           },
           "csro:indicates": {
-            "@id": "csro:CompromisedContainerProcessRisk_HybridCloudScenario",
+            "@id": "csro:CompromisedContainerProcessRisk_BalancedContainerSecurityScenario",
             "@type": "csro:Risk",
             "csro:description": "Risk of container process compromise through exploitation of vulnerabilities in public-facing applications",
             "csro:hasRiskLevel": {
-              "@id": "csro:Moderate",
-              "@type": [
-                "csro:RiskLevel",
-                "csro:ImpactRating"
-              ],
-              "rdfs:label": "Moderate"
+              "@id": "csro:Minor",
+              "@type": "csro:RiskLevel",
+              "rdfs:label": "Minor"
             },
             "csro:isTreatedBy": [
-              {
-                "@id": "csro:EnforceAPIAuthentication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enforce authentication mechanisms for all exposed container APIs",
-                "rdfs:label": "Enforce API Authentication",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-1"
-                }
-              },
-              {
-                "@id": "csro:ImplementRBAC",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement role-based access control for container orchestration and management",
-                "rdfs:label": "Implement RBAC",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-2"
-                }
-              },
-              {
-                "@id": "csro:RestrictManagementAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Restrict access to container management interfaces to authorized users and processes",
-                "rdfs:label": "Restrict Management Access",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-3"
-                }
-              },
               {
                 "@id": "csro:SecureCICDPipeline",
                 "@type": "csro:RiskTreatment",
@@ -4916,6 +4418,21 @@
                   "@id": "csro:CIC_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-1"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_CIC-1_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not focus the prevention of initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_CIC-1_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -4927,6 +4444,21 @@
                   "@id": "csro:CIC_2",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-2"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_CIC-2_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not focus the prevention of initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_CIC-2_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -4938,6 +4470,21 @@
                   "@id": "csro:CIC_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-3"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_CIC-3_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not focus the prevention of initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_CIC-3_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -4949,6 +4496,21 @@
                   "@id": "csro:CIC_4",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-4"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_CIC-4_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not focus the prevention of initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_CIC-4_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -4960,6 +4522,21 @@
                   "@id": "csro:CIC_5",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-5"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_CIC-5_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not focus the prevention of initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_CIC-5_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -4971,50 +4548,21 @@
                   "@id": "csro:CIC_6",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-6"
-                }
-              },
-              {
-                "@id": "csro:PerformRegularRiskAssessments",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Perform regular risk assessments of applications and host infrastructure",
-                "rdfs:label": "Perform Regular Risk Assessments",
-                "csro:addresses": {
-                  "@id": "csro:CRM_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-1"
-                }
-              },
-              {
-                "@id": "csro:MaintainAssetInventory",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Maintain comprehensive asset inventory for container infrastructure",
-                "rdfs:label": "Maintain Asset Inventory",
-                "csro:addresses": {
-                  "@id": "csro:CRM_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-2"
-                }
-              },
-              {
-                "@id": "csro:DocumentSecurityPolicies",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Document and enforce container security policies throughout application lifecycle",
-                "rdfs:label": "Document Security Policies",
-                "csro:addresses": {
-                  "@id": "csro:CRM_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-3"
-                }
-              },
-              {
-                "@id": "csro:ConductPeriodicAudits",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Conduct periodic security audits and reviews of containers and host devices",
-                "rdfs:label": "Conduct Periodic Audits",
-                "csro:addresses": {
-                  "@id": "csro:CRM_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-4"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_CIC-6_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not focus the prevention of initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_CIC-6_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "CI/CD and supply chain controls prevent introduction of vulnerabilities during development, but do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -5026,150 +4574,21 @@
                   "@id": "csro:HIS_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "HIS-1"
-                }
-              },
-              {
-                "@id": "csro:ScanContainerImages",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Perform vulnerability scanning on container images to identify and address security issues",
-                "rdfs:label": "Scan Container Images",
-                "csro:addresses": {
-                  "@id": "csro:IMG_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-1"
                 },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:dockerfile_no_findings",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container image vulnerability analysis found zero security findings",
-                    "rdfs:label": ""
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_HIS-1_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "An up-to-date container runtime ensures that current measures for access control are implemented"
                   },
-                  {
-                    "@id": "csro:dockerfile_analyzed",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Container image has been analyzed for vulnerabilities with vulnerability scanner",
-                    "rdfs:label": ""
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_HIS-1_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Host infrastructure security does not reduce the attack surface of exposed containers"
                   }
-                ]
-              },
-              {
-                "@id": "csro:UseMinimalBaseImages",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Use minimal base images to reduce attack surface and container footprint",
-                "rdfs:label": "Use Minimal Base Images",
-                "csro:addresses": {
-                  "@id": "csro:IMG_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-2"
-                }
-              },
-              {
-                "@id": "csro:SignAndVerifyImages",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Sign and verify container images to ensure authenticity and integrity",
-                "rdfs:label": "Sign And Verify Images",
-                "csro:addresses": {
-                  "@id": "csro:IMG_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-3"
-                }
-              },
-              {
-                "@id": "csro:PinBaseImageVersions",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Pin base image versions in Dockerfiles to ensure reproducibility and control updates",
-                "rdfs:label": "Pin Base Image Versions",
-                "csro:addresses": {
-                  "@id": "csro:IMG_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-4"
-                }
-              },
-              {
-                "@id": "csro:RebuildImagesRegularly",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Rebuild and update container images regularly to address vulnerabilities and apply patches",
-                "rdfs:label": "Rebuild Images Regularly",
-                "csro:addresses": {
-                  "@id": "csro:IMG_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-5"
-                }
-              },
-              {
-                "@id": "csro:UseTrustedRegistries",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Use only trusted and verified image registries for container deployment",
-                "rdfs:label": "Use Trusted Registries",
-                "csro:addresses": {
-                  "@id": "csro:IMG_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "IMG-6"
-                }
-              },
-              {
-                "@id": "csro:SegmentNetworks",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement network segmentation to limit container communication and reduce attack spread",
-                "rdfs:label": "Segment Networks",
-                "csro:addresses": {
-                  "@id": "csro:NET_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-1"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                }
-              },
-              {
-                "@id": "csro:ConfigureHostFirewall",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure host-level firewall rules and network policies to control traffic",
-                "rdfs:label": "Configure Host Firewall",
-                "csro:addresses": {
-                  "@id": "csro:NET_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-2"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:host-level_firewall",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Host-level firewall rules and network policies are configured and active",
-                    "rdfs:label": ""
-                  }
-                ]
-              },
-              {
-                "@id": "csro:EncryptInterContainerCommunication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Encrypt inter-container communication to protect data in transit",
-                "rdfs:label": "Encrypt Inter Container Communication",
-                "csro:addresses": {
-                  "@id": "csro:NET_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIngressEgressControls",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement ingress and egress controls to restrict container network traffic",
-                "rdfs:label": "Implement Ingress Egress Controls",
-                "csro:addresses": {
-                  "@id": "csro:NET_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-4"
                 }
               },
               {
@@ -5181,6 +4600,21 @@
                   "@id": "csro:SCM_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-1"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_SCM-1_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Secrets management controls prevent attackers from accessing credentials (e.g., passwords) to gain initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_SCM-1_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Secrets management controls do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -5192,6 +4626,21 @@
                   "@id": "csro:SCM_2",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-2"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_SCM-2_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Secrets management controls prevent attackers from accessing credentials (e.g., passwords) to gain initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_SCM-2_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Secrets management controls do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -5203,6 +4652,21 @@
                   "@id": "csro:SCM_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-3"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_SCM-3_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Secrets management controls prevent attackers from accessing credentials (e.g., passwords) to gain initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_SCM-3_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Secrets management controls do not reduce the attack surface of an exposed container"
+                  }
                 }
               },
               {
@@ -5214,94 +4678,21 @@
                   "@id": "csro:SCM_4",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "SCM-4"
-                }
-              },
-              {
-                "@id": "csro:EnableContainerLogging",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enable comprehensive container-level logging for security monitoring and audit",
-                "rdfs:label": "Enable Container Logging",
-                "csro:addresses": {
-                  "@id": "csro:MON_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-1"
-                }
-              },
-              {
-                "@id": "csro:MonitorProcessBehavior",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor host processes for anomalous behavior and suspicious activities",
-                "rdfs:label": "Monitor Process Behavior",
-                "csro:addresses": {
-                  "@id": "csro:MON_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-2"
-                }
-              },
-              {
-                "@id": "csro:UseRuntimeSecurityTools",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy runtime security tools to detect and respond to container threats",
-                "rdfs:label": "Use Runtime Security Tools",
-                "csro:addresses": {
-                  "@id": "csro:MON_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIncidentResponse",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement and maintain incident response procedures for container security events",
-                "rdfs:label": "Implement Incident Response",
-                "csro:addresses": {
-                  "@id": "csro:MON_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-4"
-                }
-              },
-              {
-                "@id": "csro:CentralizeAndProtectLogs",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Centralize logs and implement protection mechanisms to ensure integrity",
-                "rdfs:label": "Centralize And Protect Logs",
-                "csro:addresses": {
-                  "@id": "csro:MON_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-5"
-                }
-              },
-              {
-                "@id": "csro:DeployDecoyContainers",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy decoy containers as honeypots to detect malicious activities",
-                "rdfs:label": "Deploy Decoy Containers",
-                "csro:addresses": {
-                  "@id": "csro:MON_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-6"
-                }
-              },
-              {
-                "@id": "csro:MonitorAPIAndOrchestration",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor container API calls and orchestration events for anomalous patterns",
-                "rdfs:label": "Monitor API And Orchestration",
-                "csro:addresses": {
-                  "@id": "csro:MON_7",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-7"
-                }
-              },
-              {
-                "@id": "csro:AlertUnauthorizedAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure alerts for unauthorized access attempts to registries and APIs",
-                "rdfs:label": "Alert Unauthorized Access",
-                "csro:addresses": {
-                  "@id": "csro:MON_8",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-8"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exploitability_SCM-4_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Secrets management controls prevent attackers from accessing credentials (e.g., passwords) to gain initial access"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerExploitPublicFacingAppExposureRule",
+                    "AssumptionWeightID": "csro:ContainerExploitPublicFacingApp_Exposure_SCM-4_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Secrets management controls do not reduce the attack surface of an exposed container"
+                  }
                 }
               }
             ]
@@ -5321,153 +4712,153 @@
           "@type": "csro:ExploitabilityRating"
         },
         "csro:hasExposureRating": {
-          "csro:description": "Medium exposure rating",
-          "@id": "csro:MediumExposure",
+          "csro:description": "Low exposure rating",
+          "@id": "csro:LowExposure",
           "@type": "csro:ExposureRating"
         },
         "csro:hasLikelihood": {
-          "rdfs:label": "Unlikely",
-          "@id": "csro:Unlikely",
+          "rdfs:label": "Very Unlikely",
+          "@id": "csro:VeryUnlikely",
           "@type": "csro:Likelihood"
         },
         "csro:inContext": {
-          "rdfs:label": "Hybrid Cloud Scenario",
-          "csro:description": "Hybrid cloud deployment with varying security controls across on-premises and cloud environments",
+          "rdfs:label": "Balanced Container Security Scenario",
+          "csro:description": "Balanced approach with moderate security controls across all categories, typical for mid-sized organizations",
           "csro:includesAssumption": [
             {
-              "@id": "csro:HybridCloudScenario_AUTH_1"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_2"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_3"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_5"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_6"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_1"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_2"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_3"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_4"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_5"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_6"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_1"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_2"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_3"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_4"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_5"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_6"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_7"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_8"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_8"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_1"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_2"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_3"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_4"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_4"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_5"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_6"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_7"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_4"
             }
           ],
           "csro:includesComponent": [
@@ -5487,14 +4878,14 @@
               "@id": "csro:OtherApplications"
             }
           ],
-          "@id": "csro:HybridCloudScenario",
+          "@id": "csro:BalancedContainerSecurityScenario",
           "@type": "csro:ContextScenario"
         }
       },
       {
-        "@id": "csro:ContainerPtraceProcessDiscoveryAttack_HybridCloudScenario",
+        "@id": "csro:ContainerPtraceProcessDiscoveryAttack_BalancedContainerSecurityScenario",
         "@type": "csro:AttackAction",
-        "csro:description": "ContainerPtraceProcessDiscovery attack applied in HybridCloudScenario context",
+        "csro:description": "ContainerPtraceProcessDiscovery attack applied in BalancedContainerSecurityScenario context",
         "csro:appliesTechnique": {
           "@id": "csro:ContainerPtraceProcessDiscovery",
           "@type": "csro:ContainerAttackTechnique",
@@ -5520,7 +4911,7 @@
           }
         },
         "csro:causesImpact": {
-          "@id": "csro:HostProcessInformationDisclosure_HybridCloudScenario",
+          "@id": "csro:HostProcessInformationDisclosure_BalancedContainerSecurityScenario",
           "@type": "csro:Impact",
           "csro:description": "Confidentiality of host process information compromised, exposing system architecture, running services, and potential security weaknesses",
           "csro:hasImpactRating": {
@@ -5532,51 +4923,15 @@
             "csro:description": "Moderate impact rating indicating significant but manageable consequences."
           },
           "csro:indicates": {
-            "@id": "csro:SystemInformationExposureRisk_HybridCloudScenario",
+            "@id": "csro:SystemInformationExposureRisk_BalancedContainerSecurityScenario",
             "@type": "csro:Risk",
             "csro:description": "Risk of confidentiality breach through unauthorized access to host process details enabling targeted attacks",
             "csro:hasRiskLevel": {
-              "@id": "csro:Moderate",
-              "@type": [
-                "csro:RiskLevel",
-                "csro:ImpactRating"
-              ],
-              "rdfs:label": "Moderate"
+              "@id": "csro:Minor",
+              "@type": "csro:RiskLevel",
+              "rdfs:label": "Minor"
             },
             "csro:isTreatedBy": [
-              {
-                "@id": "csro:EnforceAPIAuthentication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enforce authentication mechanisms for all exposed container APIs",
-                "rdfs:label": "Enforce API Authentication",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-1"
-                }
-              },
-              {
-                "@id": "csro:ImplementRBAC",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement role-based access control for container orchestration and management",
-                "rdfs:label": "Implement RBAC",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-2"
-                }
-              },
-              {
-                "@id": "csro:RestrictManagementAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Restrict access to container management interfaces to authorized users and processes",
-                "rdfs:label": "Restrict Management Access",
-                "csro:addresses": {
-                  "@id": "csro:AUTH_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "AUTH-3"
-                }
-              },
               {
                 "@id": "csro:SecureCICDPipeline",
                 "@type": "csro:RiskTreatment",
@@ -5586,6 +4941,21 @@
                   "@id": "csro:CIC_1",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-1"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_CIC-1_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "CI/CD and supply chain controls do not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_CIC-1_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls increase trustworthiness of the privileged application, which reduces the likelihood of malicious activity"
+                  }
                 }
               },
               {
@@ -5597,6 +4967,21 @@
                   "@id": "csro:CIC_2",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-2"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_CIC-2_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "CI/CD and supply chain controls do not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_CIC-2_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls increase trustworthiness of the privileged application, which reduces the likelihood of malicious activity"
+                  }
                 }
               },
               {
@@ -5608,6 +4993,21 @@
                   "@id": "csro:CIC_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-3"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_CIC-3_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "CI/CD and supply chain controls do not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_CIC-3_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls increase trustworthiness of the privileged application, which reduces the likelihood of malicious activity"
+                  }
                 }
               },
               {
@@ -5619,6 +5019,21 @@
                   "@id": "csro:CIC_4",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-4"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_CIC-4_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "CI/CD and supply chain controls do not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_CIC-4_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls increase trustworthiness of the privileged application, which reduces the likelihood of malicious activity"
+                  }
                 }
               },
               {
@@ -5630,6 +5045,21 @@
                   "@id": "csro:CIC_5",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-5"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_CIC-5_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "CI/CD and supply chain controls do not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_CIC-5_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls increase trustworthiness of the privileged application, which reduces the likelihood of malicious activity"
+                  }
                 }
               },
               {
@@ -5641,50 +5071,21 @@
                   "@id": "csro:CIC_6",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "CIC-6"
-                }
-              },
-              {
-                "@id": "csro:PerformRegularRiskAssessments",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Perform regular risk assessments of applications and host infrastructure",
-                "rdfs:label": "Perform Regular Risk Assessments",
-                "csro:addresses": {
-                  "@id": "csro:CRM_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-1"
-                }
-              },
-              {
-                "@id": "csro:MaintainAssetInventory",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Maintain comprehensive asset inventory for container infrastructure",
-                "rdfs:label": "Maintain Asset Inventory",
-                "csro:addresses": {
-                  "@id": "csro:CRM_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-2"
-                }
-              },
-              {
-                "@id": "csro:DocumentSecurityPolicies",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Document and enforce container security policies throughout application lifecycle",
-                "rdfs:label": "Document Security Policies",
-                "csro:addresses": {
-                  "@id": "csro:CRM_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-3"
-                }
-              },
-              {
-                "@id": "csro:ConductPeriodicAudits",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Conduct periodic security audits and reviews of containers and host devices",
-                "rdfs:label": "Conduct Periodic Audits",
-                "csro:addresses": {
-                  "@id": "csro:CRM_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "CRM-4"
+                },
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_CIC-6_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "CI/CD and supply chain controls do not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_CIC-6_Weight",
+                    "WeightValue": 2.0,
+                    "EffectDescription": "CI/CD and supply chain controls increase trustworthiness of the privileged application, which reduces the likelihood of malicious activity"
+                  }
                 }
               },
               {
@@ -5696,158 +5097,21 @@
                   "@id": "csro:HIS_3",
                   "@type": "csro:ContainerSecurityAssumption",
                   "csro:assumptionId": "HIS-3"
-                }
-              },
-              {
-                "@id": "csro:EnableContainerLogging",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Enable comprehensive container-level logging for security monitoring and audit",
-                "rdfs:label": "Enable Container Logging",
-                "csro:addresses": {
-                  "@id": "csro:MON_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-1"
-                }
-              },
-              {
-                "@id": "csro:MonitorProcessBehavior",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor host processes for anomalous behavior and suspicious activities",
-                "rdfs:label": "Monitor Process Behavior",
-                "csro:addresses": {
-                  "@id": "csro:MON_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-2"
-                }
-              },
-              {
-                "@id": "csro:UseRuntimeSecurityTools",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy runtime security tools to detect and respond to container threats",
-                "rdfs:label": "Use Runtime Security Tools",
-                "csro:addresses": {
-                  "@id": "csro:MON_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIncidentResponse",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement and maintain incident response procedures for container security events",
-                "rdfs:label": "Implement Incident Response",
-                "csro:addresses": {
-                  "@id": "csro:MON_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-4"
-                }
-              },
-              {
-                "@id": "csro:CentralizeAndProtectLogs",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Centralize logs and implement protection mechanisms to ensure integrity",
-                "rdfs:label": "Centralize And Protect Logs",
-                "csro:addresses": {
-                  "@id": "csro:MON_5",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-5"
-                }
-              },
-              {
-                "@id": "csro:DeployDecoyContainers",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Deploy decoy containers as honeypots to detect malicious activities",
-                "rdfs:label": "Deploy Decoy Containers",
-                "csro:addresses": {
-                  "@id": "csro:MON_6",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-6"
-                }
-              },
-              {
-                "@id": "csro:MonitorAPIAndOrchestration",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Monitor container API calls and orchestration events for anomalous patterns",
-                "rdfs:label": "Monitor API And Orchestration",
-                "csro:addresses": {
-                  "@id": "csro:MON_7",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-7"
-                }
-              },
-              {
-                "@id": "csro:AlertUnauthorizedAccess",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure alerts for unauthorized access attempts to registries and APIs",
-                "rdfs:label": "Alert Unauthorized Access",
-                "csro:addresses": {
-                  "@id": "csro:MON_8",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "MON-8"
-                }
-              },
-              {
-                "@id": "csro:SegmentNetworks",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement network segmentation to limit container communication and reduce attack spread",
-                "rdfs:label": "Segment Networks",
-                "csro:addresses": {
-                  "@id": "csro:NET_1",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-1"
                 },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                }
-              },
-              {
-                "@id": "csro:ConfigureHostFirewall",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Configure host-level firewall rules and network policies to control traffic",
-                "rdfs:label": "Configure Host Firewall",
-                "csro:addresses": {
-                  "@id": "csro:NET_2",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-2"
-                },
-                "csro:hasGuideline": {
-                  "@id": "csro:GuidelineNetworking",
-                  "@type": "csro:ContainerSecurityGuideline",
-                  "csro:description": "Best practices for container network security and segmentation",
-                  "rdfs:label": "Container Network Security Guidelines"
-                },
-                "csro:isImplementedBy": [
-                  {
-                    "@id": "csro:host-level_firewall",
-                    "@type": "csro:ContainerDeploymentTrait",
-                    "csro:description": "Host-level firewall rules and network policies are configured and active",
-                    "rdfs:label": ""
+                "TreatmentContext": {
+                  "AssumptionSatisfactionState": "Unknown",
+                  "Exploitability": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExploitabilityRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exploitability_HIS-3_Weight",
+                    "WeightValue": 0.0,
+                    "EffectDescription": "Host infrastructure security does not make process discovery more difficult"
+                  },
+                  "Exposure": {
+                    "RuleID": "csro:ContainerPtraceProcessDiscoveryExposureRule",
+                    "AssumptionWeightID": "csro:ContainerPtraceProcessDiscovery_Exposure_HIS-3_Weight",
+                    "WeightValue": 1.0,
+                    "EffectDescription": "Monitoring which processes are traced by the container helps identifying malicious activities"
                   }
-                ]
-              },
-              {
-                "@id": "csro:EncryptInterContainerCommunication",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Encrypt inter-container communication to protect data in transit",
-                "rdfs:label": "Encrypt Inter Container Communication",
-                "csro:addresses": {
-                  "@id": "csro:NET_3",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-3"
-                }
-              },
-              {
-                "@id": "csro:ImplementIngressEgressControls",
-                "@type": "csro:RiskTreatment",
-                "csro:description": "Implement ingress and egress controls to restrict container network traffic",
-                "rdfs:label": "Implement Ingress Egress Controls",
-                "csro:addresses": {
-                  "@id": "csro:NET_4",
-                  "@type": "csro:ContainerSecurityAssumption",
-                  "csro:assumptionId": "NET-4"
                 }
               }
             ]
@@ -5879,153 +5143,153 @@
           "@type": "csro:ExploitabilityRating"
         },
         "csro:hasExposureRating": {
-          "csro:description": "Medium exposure rating",
-          "@id": "csro:MediumExposure",
+          "csro:description": "Low exposure rating",
+          "@id": "csro:LowExposure",
           "@type": "csro:ExposureRating"
         },
         "csro:hasLikelihood": {
-          "rdfs:label": "Unlikely",
-          "@id": "csro:Unlikely",
+          "rdfs:label": "Very Unlikely",
+          "@id": "csro:VeryUnlikely",
           "@type": "csro:Likelihood"
         },
         "csro:inContext": {
-          "rdfs:label": "Hybrid Cloud Scenario",
-          "csro:description": "Hybrid cloud deployment with varying security controls across on-premises and cloud environments",
+          "rdfs:label": "Balanced Container Security Scenario",
+          "csro:description": "Balanced approach with moderate security controls across all categories, typical for mid-sized organizations",
           "csro:includesAssumption": [
             {
-              "@id": "csro:HybridCloudScenario_AUTH_1"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_2"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_AUTH_3"
+              "@id": "csro:BalancedContainerSecurityScenario_AUTH_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_5"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_CIC_6"
+              "@id": "csro:BalancedContainerSecurityScenario_CIC_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_CRM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_CRM_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_HIS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_HIS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_1"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_2"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_3"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_4"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_5"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_IMG_6"
+              "@id": "csro:BalancedContainerSecurityScenario_IMG_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_1"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_2"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_3"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_4"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_5"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_6"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_7"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_MON_8"
+              "@id": "csro:BalancedContainerSecurityScenario_MON_8"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_1"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_2"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_3"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_NET_4"
+              "@id": "csro:BalancedContainerSecurityScenario_NET_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_1"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_2"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_3"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_4"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_4"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_5"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_5"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_6"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_6"
             },
             {
-              "@id": "csro:HybridCloudScenario_RTS_7"
+              "@id": "csro:BalancedContainerSecurityScenario_RTS_7"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_1"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_1"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_2"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_2"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_3"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_3"
             },
             {
-              "@id": "csro:HybridCloudScenario_SCM_4"
+              "@id": "csro:BalancedContainerSecurityScenario_SCM_4"
             }
           ],
           "csro:includesComponent": [
@@ -6045,7 +5309,7 @@
               "@id": "csro:OtherApplications"
             }
           ],
-          "@id": "csro:HybridCloudScenario",
+          "@id": "csro:BalancedContainerSecurityScenario",
           "@type": "csro:ContextScenario"
         }
       }

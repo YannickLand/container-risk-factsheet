@@ -7,16 +7,16 @@ abstract: >
   Compose files. It analyses a deployment's security posture by extracting deployment traits,
   evaluating security assumptions against the CSRO ontology, matching a context scenario,
   and identifying possible attack actions. A treatment report command groups risk remediation
-  actions by severity (Critical → High → Moderate → Low).
+  actions by risk level (Major → Significant → Moderate → Minor → Negligible).
 authors:
   - family-names: Landeck
     given-names: Yannick
     orcid: "https://orcid.org/0009-0008-0340-3602"
     github: YannickLand
-version: "1.0.0"
-date-released: "2026-03-09"
+version: "1.1.0"
+date-released: "2026-12-25"
 license: MIT
-doi: "10.5281/zenodo.18925002"
+doi: "10.5281/zenodo.18925001"
 repository-code: "https://github.com/YannickLand/container-risk-factsheet"
 keywords:
   - container security
